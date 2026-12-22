@@ -1,6 +1,10 @@
 import Link from "next/link";
-import prisma from "@/lib/prisma";
 import { ProblemCard } from "@/components/problem-card";
+import {
+  getFeaturedProblems,
+  getTotalProblemsCount,
+  getTotalTheoryQuestionsCount,
+} from "@/lib/data";
 import {
   Trophy,
   BrainCircuit,
@@ -13,29 +17,11 @@ import {
   TrendingUp,
   Cpu,
 } from "lucide-react";
-import { formatCompetition } from "@/lib/utils";
 
-export const revalidate = 60; // ISR cache
-
-export default async function HomePage() {
-  // Lấy thống kê thực tế từ SQLite database
-  const [
-    totalProblems,
-    totalTheoryQuestions,
-    competitionsCount,
-    featuredProblems,
-  ] = await Promise.all([
-    prisma.problem.count(),
-    prisma.theoryQuestion.count(),
-    prisma.problem.groupBy({
-      by: ["competition"],
-      _count: true,
-    }),
-    prisma.problem.findMany({
-      take: 6,
-      orderBy: { year: "desc" },
-    }),
-  ]);
+export default function HomePage() {
+  const totalProblems = getTotalProblemsCount();
+  const totalTheoryQuestions = getTotalTheoryQuestionsCount();
+  const featuredProblems = getFeaturedProblems(6);
 
   const domainCategories = [
     {

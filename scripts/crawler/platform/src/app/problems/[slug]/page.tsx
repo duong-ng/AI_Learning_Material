@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import prisma from "@/lib/prisma";
+import { getAllProblemSlugs, getProblemBySlug } from "@/lib/data";
 import { ProblemView } from "./problem-view";
 import type { Metadata } from "next";
 
@@ -9,11 +9,13 @@ interface Props {
   }>;
 }
 
+export function generateStaticParams() {
+  return getAllProblemSlugs().map((slug) => ({ slug }));
+}
+
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const params = await props.params;
-  const problem = await prisma.problem.findUnique({
-    where: { slug: params.slug },
-  });
+  const problem = getProblemBySlug(params.slug);
 
   if (!problem) {
     return {
@@ -29,9 +31,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function ProblemDetailPage(props: Props) {
   const params = await props.params;
-  const problem = await prisma.problem.findUnique({
-    where: { slug: params.slug },
-  });
+  const problem = getProblemBySlug(params.slug);
 
   if (!problem) {
     notFound();

@@ -61,6 +61,39 @@ interface TheoryCenterProps {
   questions: TheoryQuestionData[];
 }
 
+function renderModelBadge(model?: string, isFallback?: boolean, fallbackReason?: string) {
+  if (!model) return null;
+  const is120b = model.includes("120b");
+  const isGemma = model.includes("gemma");
+  const isLightning = model.includes("lightning");
+
+  if (isFallback || is120b || isGemma || isLightning) {
+    return (
+      <span
+        title={
+          fallbackReason
+            ? `Tự động kích hoạt mô hình dự phòng: ${fallbackReason}`
+            : "Đã tự động chuyển đổi sang mô hình dự phòng do cụm máy chủ chính quá tải"
+        }
+        className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35 shadow-sm shadow-amber-500/10 cursor-help"
+      >
+        <Zap className="w-3 h-3 text-amber-400 shrink-0" />
+        <span>{is120b ? "Nemotron 120B (Dự phòng)" : isGemma ? "Gemma 27B (Dự phòng)" : isLightning ? "Nemotron 3.5 Lightning (Dự phòng)" : model}</span>
+      </span>
+    );
+  }
+
+  return (
+    <span
+      title="Được xử lý bởi mô hình siêu quy mô NVIDIA Nemotron-3 Ultra 550B"
+      className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 shadow-sm shadow-emerald-500/10 cursor-help"
+    >
+      <Sparkles className="w-3 h-3 text-emerald-400 shrink-0" />
+      <span>Nemotron-3 Ultra 550B</span>
+    </span>
+  );
+}
+
 export function TheoryCenter({ questions }: TheoryCenterProps) {
   const [activeTab, setActiveTab] = useState<"quiz" | "exam" | "written">("quiz");
 
@@ -82,14 +115,36 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
   const [paletteFilterFlagged, setPaletteFilterFlagged] = useState<boolean>(false);
 
   // States for NVIDIA Nemotron-3 Ultra Assistant
-  const [aiExplanations, setAiExplanations] = useState<Record<string, { explanation: string; reasoning?: string; model?: string }>>({});
+  const [aiExplanations, setAiExplanations] = useState<
+    Record<
+      string,
+      {
+        explanation: string;
+        reasoning?: string;
+        model?: string;
+        isFallback?: boolean;
+        fallbackReason?: string;
+      }
+    >
+  >({});
   const [loadingAi, setLoadingAi] = useState<Record<string, boolean>>({});
   const [aiErrors, setAiErrors] = useState<Record<string, string>>({});
   const [showReasoning, setShowReasoning] = useState<Record<string, boolean>>({});
 
   // States for Interactive Q&A Chat with Nemotron-3 Ultra
   const [chatConversations, setChatConversations] = useState<
-    Record<string, Array<{ id: string; role: "user" | "assistant"; content: string; reasoning?: string; createdAt: number }>>
+    Record<
+      string,
+      Array<{
+        id: string;
+        role: "user" | "assistant";
+        content: string;
+        reasoning?: string;
+        model?: string;
+        isFallback?: boolean;
+        createdAt: number;
+      }>
+    >
   >({});
   const [userCustomInputs, setUserCustomInputs] = useState<Record<string, string>>({});
   const [sendingChat, setSendingChat] = useState<Record<string, boolean>>({});
@@ -254,6 +309,8 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
             explanation: data.explanation,
             reasoning: data.reasoning,
             model: data.model,
+            isFallback: data.isFallback,
+            fallbackReason: data.fallbackReason,
           },
         }));
       } else {
@@ -331,6 +388,8 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
           role: "assistant" as const,
           content: data.explanation,
           reasoning: data.reasoning,
+          model: data.model,
+          isFallback: data.isFallback,
           createdAt: Date.now(),
         };
         setChatConversations((prev) => ({
@@ -1044,9 +1103,11 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
                           </Button>
                         ) : (
                           <div className="flex items-center gap-2">
-                            <span className="text-[11px] text-emerald-400 font-semibold flex items-center gap-1 bg-emerald-500/10 border border-emerald-500/30 px-2.5 py-1 rounded-lg">
-                              <CheckCircle2 className="w-3.5 h-3.5" /> Đã phân tích xong
-                            </span>
+                            {renderModelBadge(
+                              aiExplanations[currentQuestion.slug].model,
+                              aiExplanations[currentQuestion.slug].isFallback,
+                              aiExplanations[currentQuestion.slug].fallbackReason
+                            )}
                             <Button
                               variant="outline"
                               size="sm"
@@ -1100,6 +1161,28 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
                     {/* AI Explanation Content */}
                     {aiExplanations[currentQuestion.slug] && !loadingAi[currentQuestion.slug] && (
                       <div className="space-y-3.5 animate-in fade-in duration-300">
+                        {/* Fallback Notice Banner if 550B was busy */}
+                        {aiExplanations[currentQuestion.slug].isFallback && (
+                          <div className="rounded-xl border border-amber-500/35 bg-amber-950/25 p-3 text-xs text-amber-200 flex items-start gap-2.5">
+                            <Zap className="w-4 h-4 text-amber-400 shrink-0 mt-0.5 animate-pulse" />
+                            <div className="space-y-0.5">
+                              <p className="font-semibold text-amber-300 flex items-center gap-1.5">
+                                <span>Đã tự động chuyển sang mô hình dự phòng:</span>
+                                <span className="underline decoration-amber-400/50">
+                                  {aiExplanations[currentQuestion.slug].model?.includes("120b")
+                                    ? "Nemotron 120B (Dự phòng)"
+                                    : aiExplanations[currentQuestion.slug].model?.includes("lightning")
+                                    ? "Nemotron 3.5 Lightning (Dự phòng)"
+                                    : "Gemma 27B (Dự phòng)"}
+                                </span>
+                              </p>
+                              <p className="text-[11px] text-amber-200/80 leading-relaxed">
+                                Cụm GPU của mô hình chính Nemotron-3 Ultra 550B hiện đang quá tải lượt truy cập từ hệ thống upstream. Hệ thống đã tự động chuyển câu hỏi sang mô hình dự phòng miễn phí để bạn tiếp tục luyện thi ngay lập tức mà không bị gián đoạn.
+                              </p>
+                            </div>
+                          </div>
+                        )}
+
                         {/* Reasoning Chain Collapsible Toggle */}
                         {aiExplanations[currentQuestion.slug].reasoning && (
                           <div className="rounded-xl border border-indigo-500/30 bg-indigo-950/20 p-3 text-xs">
@@ -1114,7 +1197,13 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
                             >
                               <span className="flex items-center gap-1.5">
                                 <Zap className="w-3.5 h-3.5 text-amber-400" />
-                                <span>Xem chuỗi suy luận logic (Reasoning Chain của Nemotron 550B)</span>
+                                <span>
+                                  Xem chuỗi suy luận logic (Reasoning Chain của{" "}
+                                  {aiExplanations[currentQuestion.slug].model?.includes("120b")
+                                    ? "Nemotron 120B"
+                                    : "Nemotron 550B"}
+                                  )
+                                </span>
                               </span>
                               <span className="text-[10px] text-muted-foreground font-sans">
                                 {showReasoning[currentQuestion.slug] ? "Thu gọn ▲" : "Mở rộng ▼"}
@@ -1217,7 +1306,8 @@ export function TheoryCenter({ questions }: TheoryCenterProps) {
                                   ) : (
                                     <>
                                       <Bot className="w-3.5 h-3.5 text-emerald-400" />
-                                      <span className="text-emerald-300">Trợ lý Nemotron 550B giải đáp:</span>
+                                      <span className="text-emerald-300">Trợ lý AI giải đáp:</span>
+                                      {renderModelBadge(msg.model, msg.isFallback)}
                                     </>
                                   )}
                                 </span>

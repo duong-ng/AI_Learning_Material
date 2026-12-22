@@ -216,7 +216,7 @@
     "stage": "Vòng Khu vực",
     "topic": "Thị giác máy tính (CV)",
     "difficulty": "Nâng cao",
-    "question": "Bộ lọc Sobel theo phương đứng có thể tách (separable filter) thành tích ngoài của hai vector:\n$$\\begin{bmatrix} 1 & 2 & 1 \\\\ 0 & 0 & 0 \\\\ -1 & -2 & -1 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} \\begin{bmatrix} 1 & 2 & 1 \\end{bmatrix}$$\nPhát biểu nào sau đây là ĐÚNG về lợi ích của phép tách này?",
+    "question": "Bộ lọc Sobel theo phương đứng có thể tách (separable filter) thành tích ngoài của hai vector:\n\n$$\n\\begin{bmatrix} 1 & 2 & 1 \\\\ 0 & 0 & 0 \\\\ -1 & -2 & -1 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} \\begin{bmatrix} 1 & 2 & 1 \\end{bmatrix}\n$$\n\nPhát biểu nào sau đây là ĐÚNG về lợi ích của phép tách này?",
     "options": [
       [
         "A",

@@ -17,6 +17,7 @@ try:
     from .theory_packs.vaic_2026 import VAIC_2026_QUESTIONS
     from .theory_packs.ioai_2024 import IOAI_2024_QUESTIONS
     from .theory_packs.voai_2025 import VOAI_2025_QUESTIONS
+    from .theory_packs.olympiad_advanced_50 import OLYMPIAD_ADVANCED_50_QUESTIONS
 except ImportError:
     from base import BaseCrawler
     from models import CrawlerConfig, CrawlResult, Problem
@@ -24,6 +25,7 @@ except ImportError:
     from theory_packs.vaic_2026 import VAIC_2026_QUESTIONS
     from theory_packs.ioai_2024 import IOAI_2024_QUESTIONS
     from theory_packs.voai_2025 import VOAI_2025_QUESTIONS
+    from theory_packs.olympiad_advanced_50 import OLYMPIAD_ADVANCED_50_QUESTIONS
 
 logger = logging.getLogger(__name__)
 
@@ -182,6 +184,7 @@ class TheoryCrawler(BaseCrawler):
         all_questions.extend(normalize(VAIC_2026_QUESTIONS))
         all_questions.extend(normalize(IOAI_2024_QUESTIONS))
         all_questions.extend(normalize(VOAI_2025_QUESTIONS))
+        all_questions.extend(normalize(OLYMPIAD_ADVANCED_50_QUESTIONS))
 
         return all_questions
 

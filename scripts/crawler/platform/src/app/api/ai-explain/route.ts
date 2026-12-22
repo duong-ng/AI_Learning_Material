@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
+export const maxDuration = 60;
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
@@ -27,7 +29,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json(
         {
           error:
-            "Chưa cấu hình OPENROUTER_API_KEY. Vui lòng thiết lập biến môi trường này trong file .env.",
+            "Chưa cấu hình OPENROUTER_API_KEY. Vui lòng thiết lập biến môi trường này trong file .env (khi chạy local) hoặc trong Vercel Environment Variables.",
         },
         { status: 500 }
       );
@@ -80,12 +82,31 @@ QUY TẮC BẮT BUỘC:
   - **C.** [Nội dung phương án C]
   - **D.** [Nội dung phương án D]
   Tuyệt đối KHÔNG ĐƯỢC viết dính liền "A. ... B. ... C. ... D. ..." trên cùng một dòng hoặc trong cùng một đoạn văn.
-- QUY TẮC BẢNG SO SÁNH (MARKDOWN TABLES):
-  Khi cần so sánh thông tin giữa các đặc trưng (features), phương pháp, thuật toán hoặc phân tích phương án, BẮT BUỘC sử dụng bảng Markdown chuẩn và MỖI HÀNG PHẢI NẰM TRÊN MỘT DÒNG RIÊNG BIỆT (bắt buộc có ký tự xuống dòng '\\n'):
-  | Tiêu chí / Phương án | Bản chất / Sai lầm | Giải thích khoa học |
-  | :--- | :--- | :--- |
-  | **A** | [Nội dung] | [Giải thích] |
-  | **B** | [Nội dung] | [Giải thích] |
+- QUY TẮC BẢNG SỐ LIỆU & MA TRẬN NHẦM LẪN (MARKDOWN TABLES & CONFUSION MATRIX):
+  Khi tạo câu hỏi, bài tập biến thể, so sánh đặc trưng hoặc trình bày ma trận nhầm lẫn (Confusion Matrix):
+  1. BẢNG DỮ LIỆU / MA TRẬN PHÂN LOẠI (MARKDOWN TABLE):
+     - MỖI HÀNG CỦA BẢNG BẮT BUỘC NẰM TRÊN MỘT DÒNG RIÊNG BIỆT (bắt buộc có ký tự xuống dòng '\\n').
+     - Tuyệt đối KHÔNG gộp các hàng trên cùng một dòng bằng cú pháp '||'.
+     - Hàng tiêu đề (Header row) và hàng phân cách (|:---|:---:|) BẮT BUỘC phải liền kề nhau trên 2 dòng liên tiếp, TUYỆT ĐỐI KHÔNG chèn dòng trống giữa chúng.
+     - Ví dụ chuẩn cho Ma trận nhầm lẫn (Confusion Matrix):
+       | Thực tế \\ Dự đoán | C_1 | C_2 | C_3 | Tổng (Support) |
+       | :--- | :---: | :---: | :---: | :---: |
+       | **C_1** | 50 | 5 | 0 | 55 |
+       | **C_2** | 10 | 20 | 0 | 30 |
+       | **C_3** | 0 | 5 | 10 | 15 |
+       | **Tổng dự đoán** | 60 | 30 | 10 | 100 |
+  2. MA TRẬN ĐẠI SỐ TOÁN HỌC (MATHEMATICAL MATRICES):
+     - Đối với các ma trận số học thuần túy (ma trận trọng số W, hiệp phương sai, kernel lọc), BẮT BUỘC dùng khối KaTeX:
+       $$
+       \mathbf{W} = \begin{bmatrix} w_{11} & w_{12} \\ w_{21} & w_{22} \end{bmatrix}
+       $$
+- QUY TẮC MINH HỌA HÌNH ẢNH & TRỰC QUAN HÓA (VISUALIZATION & DIAGRAMS):
+  Tuyệt đối KHÔNG xuất các đường dẫn ảnh ảo, link không tồn tại hoặc cú pháp lỗi như ![ảnh](undefined), \\color{red}{undefined} hay \\includegraphics.
+  Khi học sinh hoặc bài toán yêu cầu vẽ ảnh minh họa, sơ đồ cấu trúc, ma trận tensor (như Conv2D filter slices, RGB channels, kiến trúc mạng neural):
+  1. Trực quan hóa Ma trận & Tensor: BẮT BUỘC dùng khối ma trận KaTeX đẹp mắt (như $$\\mathbf{W}_{\\text{Red}} = \\begin{bmatrix} w_{0,0} & w_{0,1} & w_{0,2} \\\\ w_{1,0} & w_{1,1} & w_{1,2} \\\\ w_{2,0} & w_{2,1} & w_{2,2} \\end{bmatrix}$$) hoặc bảng số liệu Markdown chuẩn từng dòng.
+  2. Sơ đồ khối & Luồng dữ liệu (Flowcharts / Architectures): BẮT BUỘC dùng khối sơ đồ Mermaid (\`\`\`mermaid ... \`\`\`) để hệ thống tự động kết xuất sơ đồ trực quan tương tác.
+  3. Đồ họa vector hình ảnh (SVG): Có thể xuất khối mã SVG (\`\`\`svg <svg ...>...</svg> \`\`\`) với màu sắc hiện đại để web vẽ trực tiếp hình học và sơ đồ lát cắt trực quan.
+  4. Ảnh từ web: Chỉ dùng ![Mô tả ảnh](https://...) khi có URL hình ảnh thực tế, công khai và hoạt động.
 - Trả lời trực tiếp, khúc chiết, sâu sắc vào câu hỏi của học sinh. Nếu cần hãy đưa ra ví dụ minh họa bằng số hoặc chứng minh cụ thể.
 - Sử dụng tiếng Việt học thuật, chuẩn mực sư phạm, khơi gợi tư duy logic.`;
 
@@ -112,12 +133,22 @@ Nhiệm vụ của bạn là phân tích sâu sắc, khoa học, chặt chẽ v�
 QUY TẮC BẮT BUỘC VỀ TOÁN HỌC & ĐỊNH DẠNG:
 - Mọi công thức toán, ma trận, vector, chỉ số, hàm mất mát PHẢI được bọc chuẩn KaTeX ($...$ cho inline và $$...$$ cho công thức khối).
 - Viết bằng tiếng Việt học thuật, chuẩn mực, truyền cảm hứng tư duy.
-- BẢNG SO SÁNH (MARKDOWN TABLE): Khi so sánh các phương án hoặc đặc trưng, BẮT BUỘC trình bày bảng Markdown chuẩn với đầy đủ dấu xuống dòng cho từng hàng.
+- BẢNG SO SÁNH & MA TRẬN DỮ LIỆU (MARKDOWN TABLES):
+  Khi so sánh các phương án, đặc trưng, hoặc trình bày ma trận nhầm lẫn:
+  - BẮT BUỘC trình bày bảng Markdown chuẩn với MỖI HÀNG TRÊN MỘT DÒNG RIÊNG BIỆT (bắt buộc ký tự '\\n').
+  - Hàng tiêu đề và hàng phân cách (|:---|:---:|) phải nằm liền kề nhau, không chèn dòng trống giữa chúng.
+  - Tuyệt đối không dùng cú pháp '||' gộp các dòng bảng.
 - NẾU TẠO CÂU HỎI TRẮC NGHIỆM HOẶC BÀI TẬP BIẾN THỂ: Mỗi phương án A, B, C, D BẮT BUỘC phải xuống dòng riêng biệt dạng:
   - **A.** ...
   - **B.** ...
   - **C.** ...
   - **D.** ...
+- QUY TẮC MINH HỌA HÌNH ẢNH & SƠ ĐỒ TRỰC QUAN:
+  Tuyệt đối KHÔNG xuất cú pháp ảnh hỏng như ![ảnh](undefined), \\color{red}{undefined} hay \\includegraphics.
+  Để trực quan hóa các kiến trúc mạng, tensor đa chiều hay bộ lọc filter, hãy sử dụng:
+  1. Khối ma trận KaTeX: $$\\mathbf{W} = \\begin{bmatrix} ... \\end{bmatrix}$$
+  2. Sơ đồ Mermaid (\`\`\`mermaid ... \`\`\`) cho luồng dữ liệu, forward/backward pass, tensor shapes.
+  3. Khối mã đồ họa vector SVG (\`\`\`svg <svg ...>...</svg> \`\`\`) cho các hình minh họa hình học.
 
 CẤU TRÚC BÀI GIẢNG GIẢI THÍCH:
 1. 🎯 **Bản chất cốt lõi & Cơ sở lý thuyết**:
@@ -165,18 +196,26 @@ Hãy đưa ra lời giải thích chi tiết, chuyên sâu và chuẩn xác cho 
 
     const maxTokens = process.env.OPENROUTER_MAX_TOKENS
       ? parseInt(process.env.OPENROUTER_MAX_TOKENS)
-      : 4096;
+      : 8192;
 
     // Resilient fallback chain for free models when primary model is overloaded
     const candidateModels = Array.from(
       new Set(
         [
           model,
+          "nvidia/nemotron-3.5-lightning:free",
           "nvidia/nemotron-3-super-120b-a12b:free",
-          "google/gemma-4-26b-a4b-it:free",
         ].filter(Boolean)
       )
     );
+
+    const siteUrl =
+      process.env.NEXT_PUBLIC_SITE_URL ||
+      (process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : "http://localhost:3000");
+
+    const attemptTimeoutMs = process.env.VERCEL ? 22000 : 60000;
 
     let successfulData: any = null;
     let selectedModel = model;
@@ -185,7 +224,7 @@ Hãy đưa ra lời giải thích chi tiết, chuyên sâu và chuẩn xác cho 
     for (const currentModel of candidateModels) {
       try {
         const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 60000);
+        const timeoutId = setTimeout(() => controller.abort(), attemptTimeoutMs);
 
         const response = await fetch(`${baseUrl}/chat/completions`, {
           method: "POST",
@@ -193,7 +232,7 @@ Hãy đưa ra lời giải thích chi tiết, chuyên sâu và chuẩn xác cho 
           headers: {
             "Content-Type": "application/json",
             Authorization: `Bearer ${apiKey}`,
-            "HTTP-Referer": "http://localhost:3000",
+            "HTTP-Referer": siteUrl,
             "X-Title": "AI Olympiad VN Academic Assistant",
           },
           body: JSON.stringify({
@@ -257,21 +296,24 @@ Hãy đưa ra lời giải thích chi tiết, chuyên sâu và chuẩn xác cho 
               "Bạn vừa bị ngắt câu do chạm giới hạn token. Hãy viết tiếp nối liền chính xác từ chữ cuối cùng bị ngắt, hoàn thiện nốt phần bài giải còn lại một cách cô đọng, không lặp lại đoạn trước.",
           },
         ];
+        const continueController = new AbortController();
+        const continueTimeoutId = setTimeout(() => continueController.abort(), 15000);
         const continueRes = await fetch(`${baseUrl}/chat/completions`, {
           method: "POST",
+          signal: continueController.signal,
           headers: {
             "Content-Type": "application/json",
             Authorization: `Bearer ${apiKey}`,
-            "HTTP-Referer": "http://localhost:3000",
+            "HTTP-Referer": siteUrl,
             "X-Title": "AI Olympiad VN Academic Assistant Continuation",
           },
           body: JSON.stringify({
             model: selectedModel,
             messages: continuationMessages,
             temperature: 0.2,
-            max_tokens: 2048,
+            max_tokens: 4096,
           }),
-        });
+        }).finally(() => clearTimeout(continueTimeoutId));
         if (continueRes.ok) {
           const continueData = await continueRes.json();
           const contContent =
@@ -288,9 +330,14 @@ Hãy đưa ra lời giải thích chi tiết, chuyên sâu và chuẩn xác cho 
       }
     }
 
+    const effectiveModel = successfulData.model || selectedModel;
+    const isFallback = effectiveModel !== candidateModels[0];
+
     return NextResponse.json({
       success: true,
-      model: successfulData.model || selectedModel,
+      model: effectiveModel,
+      isFallback,
+      fallbackReason: isFallback ? lastErrorMessage : undefined,
       explanation: content,
       reasoning: reasoning,
       truncated: isTruncated,

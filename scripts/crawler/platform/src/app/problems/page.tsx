@@ -1,4 +1,4 @@
-import prisma from "@/lib/prisma";
+import { getProblems, getTotalProblemsCount } from "@/lib/data";
 import { ProblemCard } from "@/components/problem-card";
 import { Trophy, Search, Filter, Sparkles, BookOpen } from "lucide-react";
 import Link from "next/link";
@@ -12,8 +12,6 @@ interface PageProps {
   }>;
 }
 
-export const revalidate = 60;
-
 export default async function ProblemsPage(props: PageProps) {
   const searchParams = await props.searchParams;
   const selectedCompetition = searchParams.competition || "all";
@@ -21,36 +19,13 @@ export default async function ProblemsPage(props: PageProps) {
   const selectedDifficulty = searchParams.difficulty || "all";
   const searchQuery = searchParams.q || "";
 
-  // Build Prisma where filter
-  const where: any = {};
-
-  if (selectedCompetition !== "all") {
-    where.competition = selectedCompetition;
-  }
-
-  if (selectedDomain !== "all") {
-    where.domain = selectedDomain;
-  }
-
-  if (selectedDifficulty !== "all") {
-    where.difficulty = selectedDifficulty;
-  }
-
-  if (searchQuery.trim()) {
-    where.OR = [
-      { title: { contains: searchQuery.trim() } },
-      { tags: { contains: searchQuery.trim() } },
-      { slug: { contains: searchQuery.trim() } },
-    ];
-  }
-
-  const [problems, totalInDb] = await Promise.all([
-    prisma.problem.findMany({
-      where,
-      orderBy: [{ year: "desc" }, { competition: "asc" }],
-    }),
-    prisma.problem.count(),
-  ]);
+  const problems = getProblems({
+    competition: selectedCompetition,
+    domain: selectedDomain,
+    difficulty: selectedDifficulty,
+    q: searchQuery,
+  });
+  const totalInDb = getTotalProblemsCount();
 
   const competitionsList = [
     { code: "all", label: "Tất cả kỳ thi" },

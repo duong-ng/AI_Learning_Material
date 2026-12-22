@@ -152,7 +152,11 @@ Nhận định nào sau đây là chuẩn xác nhất?""",
         "topic": "Thị giác máy tính (CV)",
         "difficulty": "Nâng cao",
         "question": """Bộ lọc Sobel theo phương đứng có thể tách (separable filter) thành tích ngoài của hai vector:
-$$\\begin{bmatrix} 1 & 2 & 1 \\\\ 0 & 0 & 0 \\\\ -1 & -2 & -1 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} \\begin{bmatrix} 1 & 2 & 1 \\end{bmatrix}$$
+
+$$
+\\begin{bmatrix} 1 & 2 & 1 \\\\ 0 & 0 & 0 \\\\ -1 & -2 & -1 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} \\begin{bmatrix} 1 & 2 & 1 \\end{bmatrix}
+$$
+
 Phát biểu nào sau đây là ĐÚNG về lợi ích của phép tách này?""",
         "options": [
             ("A", "Giúp giảm độ phức tạp tính toán từ $K^2$ phép nhân-cộng xuống $2K$ phép nhân-cộng trên mỗi pixel, đồng thời tương đương việc làm mịn Gaussian 1D rồi lấy đạo hàm bậc nhất."),

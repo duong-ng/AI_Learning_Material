@@ -936,7 +936,7 @@
     "stage": "Vòng sơ loại Quốc gia",
     "topic": "Thị giác máy tính (CV)",
     "difficulty": "Trung bình",
-    "question": "Cho bản đồ đặc trưng ma trận $4 \\times 4$:\n$$\\begin{bmatrix}\n10 & 20 & 30 & 40 \\\\\n50 & 60 & 70 & 80 \\\\\n90 & 100 & 110 & 120 \\\\\n130 & 140 & 150 & 160\n\\end{bmatrix}$$\nTính giá trị tại vị trí $(0, 0)$ của bản đồ đầu ra sau khi áp dụng lớp gộp trung bình (Average Pooling) với kích thước cửa sổ $3 \\times 3$ và bước trượt stride = 2.",
+    "question": "Cho bản đồ đặc trưng ma trận $4 \\times 4$:\n\n$$\n\\begin{bmatrix}\n10 & 20 & 30 & 40 \\\\\n50 & 60 & 70 & 80 \\\\\n90 & 100 & 110 & 120 \\\\\n130 & 140 & 150 & 160\n\\end{bmatrix}\n$$\n\nTính giá trị tại vị trí $(0, 0)$ của bản đồ đầu ra sau khi áp dụng lớp gộp trung bình (Average Pooling) với kích thước cửa sổ $3 \\times 3$ và bước trượt stride = 2.",
     "options": [
       [
         "A",

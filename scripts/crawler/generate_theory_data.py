@@ -27,6 +27,8 @@ from theory_packs.aiml_v2 import AIML_V2_QUESTIONS
 from theory_packs.vaic_2026 import VAIC_2026_QUESTIONS
 from theory_packs.ioai_2024 import IOAI_2024_QUESTIONS
 from theory_packs.voai_2025 import VOAI_2025_QUESTIONS
+from theory_packs.olympiad_advanced_50 import OLYMPIAD_ADVANCED_50_QUESTIONS
+from theory_packs.llm_modern_architectures_50 import LLM_MODERN_ARCH_50_QUESTIONS
 
 OUTPUT_DIR = curr_dir / "data" / "theory"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -191,6 +193,12 @@ add_pack(IOAI_2024_QUESTIONS)
 # 5. Add VOAI 2025 (100 questions)
 add_pack(VOAI_2025_QUESTIONS)
 
+# 6. Add Olympiad Advanced Suite (50 questions across 10 topics)
+add_pack(OLYMPIAD_ADVANCED_50_QUESTIONS)
+
+# 7. Add LLM & Modern Foundation Architectures (50 deep theory questions)
+add_pack(LLM_MODERN_ARCH_50_QUESTIONS)
+
 print(f"Tổng số câu hỏi lý thuyết đã tích hợp: {len(THEORY_QUESTIONS)} câu.")
 
 # Lưu các file JSON chuẩn
@@ -198,6 +206,12 @@ all_file = OUTPUT_DIR / "all_theory_questions.json"
 with open(all_file, "w", encoding="utf-8") as f:
     json.dump(THEORY_QUESTIONS, f, ensure_ascii=False, indent=2)
 print(f"✓ Đã lưu toàn bộ câu hỏi vào: {all_file}")
+
+with open(OUTPUT_DIR / "llm_modern_architectures_50.json", "w", encoding="utf-8") as f:
+    json.dump(LLM_MODERN_ARCH_50_QUESTIONS, f, ensure_ascii=False, indent=2)
+
+with open(OUTPUT_DIR / "olympiad_advanced_50.json", "w", encoding="utf-8") as f:
+    json.dump(OLYMPIAD_ADVANCED_50_QUESTIONS, f, ensure_ascii=False, indent=2)
 
 with open(OUTPUT_DIR / "voai_2025_theory_100.json", "w", encoding="utf-8") as f:
     json.dump(VOAI_2025_QUESTIONS, f, ensure_ascii=False, indent=2)

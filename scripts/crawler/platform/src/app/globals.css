@@ -96,3 +96,62 @@ body {
 .katex {
   font-size: 1.05em;
 }
+
+/* Table styling for markdown content in dark mode */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.prose th {
+  background-color: hsl(var(--muted) / 0.8);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  color: hsl(var(--primary));
+  border-right: 1px solid hsl(var(--border) / 0.4);
+  border-bottom: 1px solid hsl(var(--border) / 0.8);
+  padding: 0.75rem 1rem;
+  white-space: nowrap;
+}
+
+.prose th:last-child {
+  border-right: none;
+}
+
+.prose td {
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid hsl(var(--border) / 0.4);
+  border-right: 1px solid hsl(var(--border) / 0.4);
+  color: hsl(var(--foreground) / 0.9);
+  vertical-align: middle;
+  line-height: 1.6;
+}
+
+.prose td:last-child {
+  border-right: none;
+}
+
+.prose tr:hover {
+  background-color: hsl(var(--muted) / 0.4);
+}
+
+.prose tr:nth-child(odd) {
+  background-color: transparent;
+}
+
+.prose tr:nth-child(even) {
+  background-color: hsl(var(--muted) / 0.15);
+}
+
+/* Ensure table container handles overflow */
+.prose .overflow-x-auto {
+  margin: 1.25rem 0;
+  border-radius: 0.75rem;
+  border: 1px solid hsl(var(--border) / 0.8);
+  background-color: hsl(var(--card) / 0.6);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}

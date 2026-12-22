@@ -609,12 +609,16 @@ Kích thước `output_tensor.shape` là bao nhiêu?""",
         "topic": "Thị giác máy tính (CV)",
         "difficulty": "Trung bình",
         "question": """Cho bản đồ đặc trưng ma trận $4 \\times 4$:
-$$\\begin{bmatrix}
+
+$$
+\\begin{bmatrix}
 10 & 20 & 30 & 40 \\\\
 50 & 60 & 70 & 80 \\\\
 90 & 100 & 110 & 120 \\\\
 130 & 140 & 150 & 160
-\\end{bmatrix}$$
+\\end{bmatrix}
+$$
+
 Tính giá trị tại vị trí $(0, 0)$ của bản đồ đầu ra sau khi áp dụng lớp gộp trung bình (Average Pooling) với kích thước cửa sổ $3 \\times 3$ và bước trượt stride = 2.""",
         "options": [
             ("A", "55"),
