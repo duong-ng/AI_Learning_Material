@@ -64,3 +64,91 @@ export function formatCompetition(comp: string): { name: string; full: string; b
       return { name: comp, full: comp, badgeColor: "bg-slate-700 text-white" };
   }
 }
+
+export interface NotebookLinks {
+  notebookUrl: string | null;
+  colabUrl: string | null;
+  notebookFilename: string | null;
+  isDirectNotebook: boolean;
+}
+
+const GITHUB_IPYNB_REGEX =
+  /^https?:\/\/github\.com\/([^/\s]+)\/([^/\s]+)\/blob\/([^/\s]+)\/(.+\.ipynb)(?:[?#].*)?$/i;
+
+const COLAB_GITHUB_IPYNB_REGEX =
+  /https?:\/\/colab\.research\.google\.com\/github\/([^/\s"'<>)\]]+\/[^/\s"'<>)\]]+\/blob\/[^/\s"'<>)\]]+\/[^/\s"'<>)\]]+(?:\/[^/\s"'<>)\]]+)*\.ipynb)/i;
+
+const COLAB_DRIVE_REGEX =
+  /https?:\/\/colab\.research\.google\.com\/drive\/[^\s"'<>)\]]+/i;
+
+export function getNotebookLinks(
+  starterCode?: string | null,
+  description?: string | null
+): NotebookLinks {
+  const rawStarter = starterCode?.trim() || null;
+  const rawDesc = description || "";
+
+  let notebookUrl: string | null = rawStarter;
+  let colabUrl: string | null = null;
+
+  if (rawStarter) {
+    const ghMatch = rawStarter.match(GITHUB_IPYNB_REGEX);
+    if (ghMatch) {
+      const [, owner, repo, branch, filePath] = ghMatch;
+      colabUrl = `https://colab.research.google.com/github/${owner}/${repo}/blob/${branch}/${filePath}`;
+    } else if (/^https?:\/\/colab\.research\.google\.com\//i.test(rawStarter)) {
+      colabUrl = rawStarter;
+      const colabGhMatch = rawStarter.match(COLAB_GITHUB_IPYNB_REGEX);
+      if (colabGhMatch) {
+        notebookUrl = `https://github.com/${colabGhMatch[1]}`;
+      }
+    }
+  }
+
+  if (!colabUrl && rawDesc) {
+    const descColabGh = rawDesc.match(COLAB_GITHUB_IPYNB_REGEX);
+    if (descColabGh) {
+      colabUrl = descColabGh[0].replace(/[.,;]+$/, "");
+      if (!notebookUrl) {
+        notebookUrl = `https://github.com/${descColabGh[1]}`;
+      }
+    } else {
+      const descColabDrive = rawDesc.match(COLAB_DRIVE_REGEX);
+      if (descColabDrive) {
+        const cleaned = descColabDrive[0].replace(/[.,;)]+$/, "");
+        if (!cleaned.includes("assets/colab-badge.svg")) {
+          colabUrl = cleaned;
+          if (!notebookUrl) {
+            notebookUrl = cleaned;
+          }
+        }
+      }
+    }
+  }
+
+  const isDirectNotebook = Boolean(
+    notebookUrl &&
+      (/\.ipynb(?:[?#].*)?$/i.test(notebookUrl) ||
+        /^https?:\/\/colab\.research\.google\.com\//i.test(notebookUrl))
+  );
+
+  let notebookFilename: string | null = null;
+  if (notebookUrl && /\.ipynb(?:[?#].*)?$/i.test(notebookUrl)) {
+    const cleanPath = notebookUrl.split(/[?#]/)[0];
+    const lastSeg = cleanPath.split("/").pop();
+    if (lastSeg) {
+      try {
+        notebookFilename = decodeURIComponent(lastSeg);
+      } catch {
+        notebookFilename = lastSeg;
+      }
+    }
+  }
+
+  return {
+    notebookUrl,
+    colabUrl,
+    notebookFilename,
+    isDirectNotebook,
+  };
+}

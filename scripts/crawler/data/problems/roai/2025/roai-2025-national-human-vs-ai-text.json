@@ -18,7 +18,7 @@
   "dataset_links": [
     "https://judge.nitro-ai.org/competitions"
   ],
-  "starter_code_url": null,
+  "starter_code_url": "https://github.com/jaredliw/ioai-tsp-2025/blob/main/onia-romania-2025/onia/om-vs-ai/om-vs-ai.ipynb",
   "solution_notebook_url": "https://github.com/stefanasandei/roai-solved",
   "editorial_md": "Detailed solution walk-throughs available in the community archive at stefanasandei/roai-solved.",
   "source_url": "https://olimpiada-ai.ro/en",

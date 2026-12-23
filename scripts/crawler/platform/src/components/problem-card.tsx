@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Badge } from "./ui/badge";
-import { formatDifficulty, formatDomain, formatCompetition } from "@/lib/utils";
-import { BookOpen, Database, Sparkles, ArrowRight, Layers } from "lucide-react";
+import { formatDifficulty, formatDomain, formatCompetition, getNotebookLinks } from "@/lib/utils";
+import { BookOpen, Code2, Database, ExternalLink, Sparkles, ArrowRight, Layers } from "lucide-react";
 
 export interface ProblemCardData {
   id: string;
@@ -15,6 +15,7 @@ export interface ProblemCardData {
   evaluationMetric?: string | null;
   tags?: string | null;
   datasetUrl?: string | null;
+  starterCode?: string | null;
   editorial?: string | null;
 }
 
@@ -32,6 +33,7 @@ export function ProblemCard({ problem }: ProblemCardProps) {
     : [];
 
   const hasEditorial = !!problem.editorial && problem.editorial.length > 50;
+  const { notebookUrl, colabUrl, isDirectNotebook } = getNotebookLinks(problem.starterCode);
 
   return (
     <div className="group relative rounded-xl border border-border/80 bg-card/80 backdrop-blur-sm p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10 flex flex-col justify-between">
@@ -118,6 +120,23 @@ export function ProblemCard({ problem }: ProblemCardProps) {
               <Database className="w-3 h-3" />
               <span>Dataset</span>
             </span>
+          )}
+
+          {(colabUrl || (notebookUrl && isDirectNotebook)) && (
+            <a
+              href={colabUrl || notebookUrl!}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-amber-300 hover:text-amber-200 text-[11px] font-semibold bg-amber-500/10 hover:bg-amber-500/20 px-1.5 py-0.5 rounded border border-amber-500/30 transition-colors"
+              title={colabUrl ? "Mở trực tiếp trên Google Colab" : "Mở Jupyter Notebook (.ipynb)"}
+            >
+              {colabUrl ? (
+                <ExternalLink className="w-3 h-3" />
+              ) : (
+                <Code2 className="w-3 h-3" />
+              )}
+              <span>{colabUrl ? "Colab" : "Notebook"}</span>
+            </a>
           )}
         </div>
 

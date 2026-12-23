@@ -206,7 +206,28 @@ function preprocessMarkdownContent(text: string): string {
   // STEP F: Restore protected pipes (as \vert inside table rows, as | elsewhere)
   processed = restoreMathPipes(processed);
 
-  // 5. Normalize HTML <img> tags to Markdown images
+  // 5. Normalize HTML <a> and <img> tags to Markdown
+  // 5a. Convert <a href="..."><img ... /></a> before standalone <img> so linked badges (e.g. Open In Colab) work cleanly
+  processed = processed.replace(
+    /<a\s+[^>]*href=["']([^"']+)["'][^>]*>\s*<img\s+[^>]*src=["']([^"']+)["'][^>]*alt=["']([^"']*)["'][^>]*\/?>\s*<\/a>/gi,
+    "[![$3]($2)]($1)"
+  );
+  processed = processed.replace(
+    /<a\s+[^>]*href=["']([^"']+)["'][^>]*>\s*<img\s+[^>]*alt=["']([^"']*)["'][^>]*src=["']([^"']+)["'][^>]*\/?>\s*<\/a>/gi,
+    "[![$2]($3)]($1)"
+  );
+  processed = processed.replace(
+    /<a\s+[^>]*href=["']([^"']+)["'][^>]*>\s*<img\s+[^>]*src=["']([^"']+)["'][^>]*\/?>\s*<\/a>/gi,
+    "[![Open Link]($2)]($1)"
+  );
+  // 5b. Convert simple HTML text links <a href="...">text</a> to [text](url)
+  processed = processed.replace(
+    /<a\s+[^>]*href=["']([^"']+)["'][^>]*>([^<]+)<\/a>/gi,
+    "[$2]($1)"
+  );
+  // 5c. Strip wrapper <p align="..."> and </p> tags so they don't render as literal text
+  processed = processed.replace(/<\/?p(?:\s+align=["'][^"']*["'])?\s*>/gi, "\n\n");
+  // 5d. Normalize standalone HTML <img> tags to Markdown images
   processed = processed.replace(/<img\s+[^>]*src=["']([^"']+)["'][^>]*alt=["']([^"']*)["'][^>]*\/?>/gi, "![$2]($1)");
   processed = processed.replace(/<img\s+[^>]*alt=["']([^"']*)["'][^>]*src=["']([^"']+)["'][^>]*\/?>/gi, "![$1]($2)");
   processed = processed.replace(/<img\s+[^>]*src=["']([^"']+)["'][^>]*\/?>/gi, "![Hình ảnh minh họa]($1)");
@@ -276,8 +297,41 @@ export function MarkdownMath({ content, className = "" }: MarkdownMathProps) {
               </div>
             );
           },
+          a({ href, children, ...props }) {
+            const hrefStr = typeof href === "string" ? href : "";
+            const isExternal = /^https?:\/\//i.test(hrefStr);
+            return (
+              <a
+                href={hrefStr}
+                target={isExternal ? "_blank" : undefined}
+                rel={isExternal ? "noopener noreferrer" : undefined}
+                className="text-indigo-400 hover:text-indigo-300 underline underline-offset-2 transition-colors"
+                {...props}
+              >
+                {children}
+              </a>
+            );
+          },
           img({ src, alt, ...props }) {
             const srcStr = typeof src === "string" ? src : "";
+            const isBadge =
+              srcStr.includes("colab-badge.svg") ||
+              srcStr.includes("shields.io") ||
+              srcStr.includes("badge.svg") ||
+              /open in colab/i.test(alt || "");
+
+            if (isBadge) {
+              return (
+                <img
+                  src={src}
+                  alt={alt || "Badge"}
+                  className="inline-block h-7 w-auto my-1 rounded hover:opacity-90 transition-opacity not-prose"
+                  loading="lazy"
+                  {...props}
+                />
+              );
+            }
+
             const isInvalidSrc =
               !srcStr ||
               srcStr === "undefined" ||

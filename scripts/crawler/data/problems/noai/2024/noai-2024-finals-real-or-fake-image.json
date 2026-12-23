@@ -19,7 +19,7 @@
     "https://raw.githubusercontent.com/jaredliw/ioai-tsp-2025/main/noai-china-2024/real-or-fake-image/data_train.csv",
     "https://bohrium.dp.tech/competitions/2623226705?tab=datasets"
   ],
-  "starter_code_url": "https://github.com/jaredliw/ioai-tsp-2025/tree/main/noai-china-2024/real-or-fake-image",
+  "starter_code_url": "https://github.com/jaredliw/ioai-tsp-2025/blob/main/noai-china-2024/real-or-fake-image/real-or-fake-image.ipynb",
   "solution_notebook_url": "https://github.com/jaredliw/ioai-tsp-2025/blob/main/noai-china-2024/real-or-fake-image/submission_model.py",
   "editorial_md": "Includes baseline PyTorch training pipeline and model architecture definition in submission_model.py.",
   "source_url": "https://github.com/jaredliw/ioai-tsp-2025/tree/main/noai-china-2024/real-or-fake-image",

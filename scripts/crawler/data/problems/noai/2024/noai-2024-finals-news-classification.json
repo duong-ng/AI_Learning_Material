@@ -20,7 +20,7 @@
     "https://bohrium.dp.tech/competitions/2223242868?tab=datasets",
     "https://raw.githubusercontent.com/jaredliw/ioai-tsp-2025/main/noai-china-2024/news-text-classification/data_train.csv"
   ],
-  "starter_code_url": "https://github.com/jaredliw/ioai-tsp-2025/tree/main/noai-china-2024/news-text-classification",
+  "starter_code_url": "https://github.com/jaredliw/ioai-tsp-2025/blob/main/noai-china-2024/news-text-classification/news-text-classification-BERT.ipynb",
   "solution_notebook_url": "https://github.com/jaredliw/ioai-tsp-2025/blob/main/noai-china-2024/news-text-classification/submission_model.py",
   "editorial_md": "Includes baseline PyTorch training pipeline and model architecture definition in submission_model.py.",
   "source_url": "https://github.com/jaredliw/ioai-tsp-2025/tree/main/noai-china-2024/news-text-classification",

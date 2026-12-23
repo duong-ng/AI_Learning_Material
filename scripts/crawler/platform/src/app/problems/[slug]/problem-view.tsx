@@ -20,7 +20,7 @@ import {
 import { MarkdownMath } from "@/components/markdown-math";
 import { CodeViewer } from "@/components/code-viewer";
 import { MockTimer } from "@/components/mock-timer";
-import { formatDifficulty, formatDomain, formatCompetition } from "@/lib/utils";
+import { formatDifficulty, formatDomain, formatCompetition, getNotebookLinks } from "@/lib/utils";
 
 interface ProblemViewProps {
   problem: {
@@ -72,6 +72,8 @@ export function ProblemView({ problem }: ProblemViewProps) {
     : [];
 
   const hasEditorial = !!problem.editorial && problem.editorial.length > 30;
+  const { notebookUrl, colabUrl, notebookFilename, isDirectNotebook } =
+    getNotebookLinks(problem.starterCode, problem.description);
 
   return (
     <div className="space-y-8">
@@ -136,15 +138,31 @@ export function ProblemView({ problem }: ProblemViewProps) {
             </a>
           )}
 
-          {problem.starterCode && (
+          {colabUrl && (
             <a
-              href={problem.starterCode}
+              href={colabUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 px-3.5 py-2 text-xs font-semibold text-amber-300 transition-colors"
+            >
+              <ExternalLink className="w-3.5 h-3.5" />
+              <span>Mở Google Colab</span>
+            </a>
+          )}
+
+          {notebookUrl && (
+            <a
+              href={notebookUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-lg bg-purple-600/20 hover:bg-purple-600/30 border border-purple-500/40 px-3.5 py-2 text-xs font-semibold text-purple-400 transition-colors"
             >
               <Code2 className="w-3.5 h-3.5" />
-              <span>Jupyter Starter Code</span>
+              <span>
+                {isDirectNotebook
+                  ? `Mở Notebook (.ipynb)${notebookFilename ? ` · ${notebookFilename}` : ""}`
+                  : "Mã Nguồn Tham Khảo"}
+              </span>
               <ExternalLink className="w-3 h-3" />
             </a>
           )}
@@ -294,6 +312,62 @@ export function ProblemView({ problem }: ProblemViewProps) {
       {/* Tab 3: Starter Code */}
       {activeTab === "starter" && (
         <div className="space-y-6">
+          {(notebookUrl || colabUrl) && (
+            <div className="rounded-2xl border border-amber-500/30 bg-gradient-to-r from-amber-950/30 via-purple-950/25 to-indigo-950/25 p-5 sm:p-6 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="space-y-1">
+                <div className="flex items-center gap-2 text-amber-300 font-bold text-sm">
+                  <Code2 className="w-4 h-4" />
+                  <span>
+                    {isDirectNotebook
+                      ? "Notebook Chính Thức Từ Ban Tổ Chức"
+                      : "Kho Mã Nguồn Tham Khảo Chính Thức"}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  {notebookFilename ? (
+                    <>
+                      Tệp gốc:{" "}
+                      <code className="rounded bg-black/40 px-1.5 py-0.5 font-mono text-amber-200">
+                        {notebookFilename}
+                      </code>
+                    </>
+                  ) : (
+                    "Mở trực tiếp tài nguyên mã nguồn chính thức của bài toán này."
+                  )}
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                {colabUrl && (
+                  <a
+                    href={colabUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 px-4 py-2 text-xs font-bold text-slate-950 shadow-md transition-colors"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5" />
+                    <span>Mở trực tiếp trên Google Colab</span>
+                  </a>
+                )}
+                {notebookUrl && (
+                  <a
+                    href={notebookUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 px-4 py-2 text-xs font-bold text-white shadow-md transition-colors"
+                  >
+                    <Code2 className="w-3.5 h-3.5" />
+                    <span>
+                      {isDirectNotebook
+                        ? "Xem Notebook .ipynb trên GitHub"
+                        : "Mở Kho Mã Nguồn"}
+                    </span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                )}
+              </div>
+            </div>
+          )}
+
           <div className="rounded-2xl border border-border/80 bg-card/60 backdrop-blur-md p-6 sm:p-8 shadow-xl">
             <h3 className="text-base font-bold text-foreground mb-3 flex items-center gap-2">
               <Code2 className="w-4 h-4 text-purple-400" />
@@ -346,23 +420,6 @@ class CompetitionDataset(Dataset):
 train_loader = DataLoader(CompetitionDataset("train.csv"), batch_size=32, shuffle=True)
 print("DataLoader sẵn sàng huấn luyện!")`}
             />
-
-            {problem.starterCode && (
-              <div className="mt-6 flex items-center justify-between rounded-xl border border-purple-500/30 bg-purple-950/20 p-4">
-                <span className="text-xs text-purple-300 font-medium">
-                  Xem Jupyter Notebook chính thức từ ban tổ chức:
-                </span>
-                <a
-                  href={problem.starterCode}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 px-3 py-1.5 text-xs font-semibold text-white transition-colors"
-                >
-                  <ExternalLink className="w-3.5 h-3.5" />
-                  <span>Mở trên GitHub / Kaggle</span>
-                </a>
-              </div>
-            )}
           </div>
         </div>
       )}
