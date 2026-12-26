@@ -1,0 +1,1265 @@
+{
+  "aicc-round1-defected-nuts": {
+    "family": "accuracy",
+    "metricName": "Accuracy",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Accuracy} = \\frac{1}{N} \\sum_{i=1}^{N} \\mathbb{1}[\\hat{y}_i = y_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label` (`label` ∈ `{0, 1}`, với `1` là hạt lỗi, `0` là hạt đạt chuẩn).",
+    "notes": "",
+    "sourceNote": "Bộ test tổng hợp mô phỏng đúng đặc trưng kiểm tra khuyết tật công nghiệp (AICC Round 1).",
+    "testCount": 60,
+    "baselineScore": 81.67,
+    "targetScore": 100.0,
+    "slug": "aicc-round1-defected-nuts",
+    "testInputPath": "/benchmarks/aicc-round1-defected-nuts/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round1-defected-nuts/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\nnut_0000,1\nnut_0001,0\nnut_0002,1\nnut_0003,1\nnut_0004,0\nnut_0005,0\nnut_0006,1\n... (53 dòng nữa)"
+  },
+  "aicc-round3-drawn-apart": {
+    "family": "accuracy",
+    "metricName": "Accuracy",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Accuracy} = \\frac{1}{N} \\sum_{i=1}^{N} \\mathbb{1}[\\hat{y}_i = y_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label` (`label` ∈ `{0..9}` đại diện 10 lớp đối tượng DomainNet).",
+    "notes": "",
+    "sourceNote": "Bộ test tổng hợp đa miền (sketch/clipart/painting/quickdraw) mô phỏng đúng AICC Round 3 Drawn Apart.",
+    "testCount": 80,
+    "baselineScore": 77.5,
+    "targetScore": 100.0,
+    "slug": "aicc-round3-drawn-apart",
+    "testInputPath": "/benchmarks/aicc-round3-drawn-apart/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round3-drawn-apart/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\ndraw_0000,0\ndraw_0001,1\ndraw_0002,2\ndraw_0003,3\ndraw_0004,4\ndraw_0005,1\ndraw_0006,5\n... (73 dòng nữa)"
+  },
+  "ioai-2025-scientific-antique": {
+    "family": "accuracy",
+    "metricName": "Accuracy",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Accuracy} = \\frac{1}{N} \\sum_{i=1}^{N} \\mathbb{1}[\\hat{y}_i = y_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label` (`0` = real, `1` = fake).",
+    "notes": "",
+    "sourceNote": "Dữ liệu 5D cấu trúc two-moons đúng mô tả đề gốc IOAI 2025 Antique.",
+    "testCount": 80,
+    "baselineScore": 63.75,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-antique",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-antique/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-antique/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\nart_0000,0\nart_0001,1\nart_0002,0\nart_0003,0\nart_0004,0\nart_0005,1\nart_0006,0\n... (73 dòng nữa)"
+  },
+  "noai-2024-finals-basketball-shooting": {
+    "family": "accuracy",
+    "metricName": "Accuracy (NOAI 2024)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Accuracy} = \\frac{1}{N} \\sum_{i=1}^{N} \\mathbb{1}[\\widehat{\\text{shot}}_i = \\text{shot}_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "shot_made_flag"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,shot_made_flag` (`0` = trượt, `1` = vào rổ). Lưu ý: trên đề gốc NOAI, bài còn ràng buộc kiến trúc ≤ 3 lớp Linear, mỗi lớp ≤ 8 neuron.",
+    "notes": "",
+    "sourceNote": "Bộ test mô phỏng đúng biến `loc_x, loc_y, minutes_remaining, shot_distance` của NOAI 2024.",
+    "testCount": 100,
+    "baselineScore": 60.0,
+    "targetScore": 100.0,
+    "slug": "noai-2024-finals-basketball-shooting",
+    "testInputPath": "/benchmarks/noai-2024-finals-basketball-shooting/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/noai-2024-finals-basketball-shooting/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,shot_made_flag\nshot_0000,1\nshot_0001,1\nshot_0002,1\nshot_0003,1\nshot_0004,0\nshot_0005,0\nshot_0006,0\n... (93 dòng nữa)"
+  },
+  "noai-2024-finals-real-or-fake-image": {
+    "family": "accuracy",
+    "metricName": "Accuracy (Real vs Fake)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Accuracy} = \\frac{1}{N} \\sum_{i=1}^{N} \\mathbb{1}[\\hat{y}_i = y_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label` (`0` = ảnh thật CIFAR, `1` = ảnh giả UViT Diffusion).",
+    "notes": "",
+    "sourceNote": "Bộ test mô phỏng đúng quy ước nhãn 0/1 của NOAI 2024 Real or Fake Image.",
+    "testCount": 80,
+    "baselineScore": 81.25,
+    "targetScore": 100.0,
+    "slug": "noai-2024-finals-real-or-fake-image",
+    "testInputPath": "/benchmarks/noai-2024-finals-real-or-fake-image/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/noai-2024-finals-real-or-fake-image/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\nimg_0000,0\nimg_0001,0\nimg_0002,0\nimg_0003,1\nimg_0004,0\nimg_0005,1\nimg_0006,0\n... (73 dòng nữa)"
+  },
+  "ioai-2025-scientific-restroom": {
+    "family": "accuracy",
+    "metricName": "Exact Match Accuracy",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Accuracy} = \\frac{1}{N} \\sum_{i=1}^{N} \\mathbb{1}[\\widehat{\\text{match}}_i = \\text{match}_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "cropped_id",
+      "matched_uncropped_id"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `cropped_id,matched_uncropped_id` ghép mỗi ảnh biển hiệu đã cắt với ảnh biển hiệu chưa cắt **cùng phòng vệ sinh** và **khác giới tính**.",
+    "sourceNote": "Mô phỏng đúng bài toán ghép color-histogram IOAI 2025 Restroom (15 phòng vệ sinh, 30 ảnh cropped & 30 ảnh uncropped).",
+    "testCount": 30,
+    "baselineScore": 86.67,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-restroom",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-restroom/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-restroom/sample_submission.csv",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "cropped_id,matched_uncropped_id\ncrop_00,uncrop_R00_F\ncrop_01,uncrop_R00_M\ncrop_02,uncrop_R01_F\ncrop_03,uncrop_R01_M\ncrop_04,uncrop_R02_F\ncrop_05,uncrop_R02_M\ncrop_06,uncrop_R03_F\n... (23 dòng nữa)"
+  },
+  "aicc-round1-is-that-audio": {
+    "family": "macro_f1",
+    "metricName": "Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Macro F1} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{2 \\cdot \\text{TP}_c}{2\\cdot \\text{TP}_c + \\text{FP}_c + \\text{FN}_c}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label`. Nhãn hợp lệ: `airport`, `bus`, `metro`, `park`, `public_square`, `shopping_mall`, `street_pedestrian`, `street_traffic`, `tram`, `metro_station`.",
+    "sourceNote": "Bộ test đặc trưng âm học tổng hợp 10 bối cảnh âm thanh (AICC Round 1).",
+    "testCount": 60,
+    "baselineScore": 74.29,
+    "targetScore": 100.0,
+    "slug": "aicc-round1-is-that-audio",
+    "testInputPath": "/benchmarks/aicc-round1-is-that-audio/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round1-is-that-audio/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\naud_0000,airport\naud_0001,bus\naud_0002,bus\naud_0003,tram\naud_0004,public_square\naud_0005,shopping_mall\naud_0006,street_pedestrian\n... (53 dòng nữa)"
+  },
+  "aicc-round3-sound-of-nature": {
+    "family": "macro_f1",
+    "metricName": "Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Macro F1} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{2 \\cdot \\text{TP}_c}{2\\cdot \\text{TP}_c + \\text{FP}_c + \\text{FN}_c}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "species"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,species`. Nhãn hợp lệ: `species_00`, `species_01`, `species_02`, `species_03`, `species_04`, `species_05`, `species_06`, `species_07`, `species_08`, `species_09`, `species_10`, `species_11`.",
+    "sourceNote": "Bộ test tổng hợp 12 loài sinh học (AICC Round 3 Sound of Nature).",
+    "testCount": 72,
+    "baselineScore": 57.4,
+    "targetScore": 100.0,
+    "slug": "aicc-round3-sound-of-nature",
+    "testInputPath": "/benchmarks/aicc-round3-sound-of-nature/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round3-sound-of-nature/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,species\nbio_0000,species_10\nbio_0001,species_01\nbio_0002,species_10\nbio_0003,species_07\nbio_0004,species_04\nbio_0005,species_02\nbio_0006,species_06\n... (65 dòng nữa)"
+  },
+  "ioai-2024-scientific-athome-cipher-nlp": {
+    "family": "macro_f1",
+    "metricName": "Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Macro F1} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{2 \\cdot \\text{TP}_c}{2\\cdot \\text{TP}_c + \\text{FP}_c + \\text{FN}_c}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label`. Nhãn hợp lệ: `0`, `1`, `2`, `3`, `4`, `5`.",
+    "sourceNote": "Chuỗi ký tự mật mã tổng hợp 6 nhóm ngữ pháp (IOAI 2024 At-Home Cipher NLP).",
+    "testCount": 60,
+    "baselineScore": 63.23,
+    "targetScore": 100.0,
+    "slug": "ioai-2024-scientific-athome-cipher-nlp",
+    "testInputPath": "/benchmarks/ioai-2024-scientific-athome-cipher-nlp/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/ioai-2024-scientific-athome-cipher-nlp/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\ncip_0000,0\ncip_0001,1\ncip_0002,2\ncip_0003,3\ncip_0004,4\ncip_0005,5\ncip_0006,5\n... (53 dòng nữa)"
+  },
+  "ioai-2024-scientific-nlp-help-bobai": {
+    "family": "macro_f1",
+    "metricName": "Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Macro F1} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{2 \\cdot \\text{TP}_c}{2\\cdot \\text{TP}_c + \\text{FP}_c + \\text{FN}_c}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,label`. Nhãn hợp lệ: `0`, `1`, `2`, `3`, `4`, `5`, `6`.",
+    "sourceNote": "Bộ test 7 phương ngữ (5 lớp cũ 0..4 và 2 lớp mới 5..6) đúng bài IOAI 2024 Help BOBAI.",
+    "testCount": 70,
+    "baselineScore": 63.48,
+    "targetScore": 100.0,
+    "slug": "ioai-2024-scientific-nlp-help-bobai",
+    "testInputPath": "/benchmarks/ioai-2024-scientific-nlp-help-bobai/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/ioai-2024-scientific-nlp-help-bobai/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,label\ndlg_0000,6\ndlg_0001,5\ndlg_0002,3\ndlg_0003,3\ndlg_0004,1\ndlg_0005,5\ndlg_0006,2\n... (63 dòng nữa)"
+  },
+  "noai-2024-finals-news-classification": {
+    "family": "macro_f1",
+    "metricName": "Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Macro F1} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{2 \\cdot \\text{TP}_c}{2\\cdot \\text{TP}_c + \\text{FP}_c + \\text{FN}_c}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "category"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,category`. Nhãn hợp lệ: `business`, `entertainment`, `sport`, `tech`.",
+    "sourceNote": "Bộ test 4 chủ đề chính xác (`business, entertainment, sport, tech`) của NOAI 2024 News Classification.",
+    "testCount": 60,
+    "baselineScore": 76.97,
+    "targetScore": 100.0,
+    "slug": "noai-2024-finals-news-classification",
+    "testInputPath": "/benchmarks/noai-2024-finals-news-classification/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/noai-2024-finals-news-classification/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,category\nnews_0000,business\nnews_0001,business\nnews_0002,sport\nnews_0003,tech\nnews_0004,business\nnews_0005,entertainment\nnews_0006,sport\n... (53 dòng nữa)"
+  },
+  "roai-2025-national-byzantine-music": {
+    "family": "macro_f1",
+    "metricName": "Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Macro F1} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{2 \\cdot \\text{TP}_c}{2\\cdot \\text{TP}_c + \\text{FP}_c + \\text{FN}_c}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "neume_class"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,neume_class`. Nhãn hợp lệ: `ison`, `oligon`, `petaste`, `kentemata`, `apostrophos`, `hyporrhoe`, `klasmas`, `gorgon`.",
+    "sourceNote": "Bộ test 8 ký hiệu âm nhạc Byzantine cổ mô phỏng ROAI 2025 National Round.",
+    "testCount": 64,
+    "baselineScore": 54.23,
+    "targetScore": 100.0,
+    "slug": "roai-2025-national-byzantine-music",
+    "testInputPath": "/benchmarks/roai-2025-national-byzantine-music/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/roai-2025-national-byzantine-music/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,neume_class\nneume_0000,ison\nneume_0001,oligon\nneume_0002,klasmas\nneume_0003,oligon\nneume_0004,apostrophos\nneume_0005,petaste\nneume_0006,apostrophos\n... (57 dòng nữa)"
+  },
+  "ioai-2026-athome-task-1": {
+    "family": "old_new_accuracy",
+    "metricName": "50/50 Old-New Accuracy",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{1}{2}\\,\\text{Acc}_{\\text{old}} + \\frac{1}{2}\\,\\text{Acc}_{\\text{new}}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "clip_id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `clip_id,label` (`label` ∈ `{0..28}`: `0..15` là 16 lớp âm thanh cũ, `16..28` là 13 lớp âm thanh mới).",
+    "sourceNote": "Áp dụng đúng công thức 50/50 của IOAI 2026 At-Home Task 1 (Operation Night Watch, 29 lớp AST).",
+    "testCount": 87,
+    "baselineScore": 61.62,
+    "targetScore": 100.0,
+    "slug": "ioai-2026-athome-task-1",
+    "testInputPath": "/benchmarks/ioai-2026-athome-task-1/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/ioai-2026-athome-task-1/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "clip_id,label\nclip_0000,0\nclip_0001,22\nclip_0002,17\nclip_0003,3\nclip_0004,27\nclip_0005,26\nclip_0006,20\n... (80 dòng nữa)"
+  },
+  "aicc-round2-face-matching": {
+    "family": "roc_auc",
+    "metricName": "ROC-AUC",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{AUC} = \\mathbb{P}(s(x^+) > s(x^-))$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "pair_id",
+      "probability"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `pair_id,probability` với `probability` ∈ `[0, 1]` (xác suất hai ảnh cùng người).",
+    "sourceNote": "Bộ test tổng hợp 80 cặp khuôn mặt (AICC Round 2 Face Matching).",
+    "testCount": 80,
+    "baselineScore": 88.88,
+    "targetScore": 100.0,
+    "slug": "aicc-round2-face-matching",
+    "testInputPath": "/benchmarks/aicc-round2-face-matching/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round2-face-matching/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "pair_id,probability\npair_0000,0.6464\npair_0001,0.7022\npair_0002,0.743\npair_0003,0.6213\npair_0004,0.7642\npair_0005,0.5616\npair_0006,0.9431\n... (73 dòng nữa)"
+  },
+  "polish-oai-2025-stage1-hallucination-detection": {
+    "family": "roc_auc",
+    "metricName": "ROC-AUC (0–100 pts)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = 100 \\times \\text{ROC-AUC}(y, \\hat{p})$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "prob_true"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,prob_true` (`prob_true` ∈ `[0, 1]`, xác suất câu trả lời là **chính xác / không hallucinate**).",
+    "sourceNote": "Cấu trúc JSON gồm `question, answer, supporting_answers` đúng Polish OAI 2025 Stage 1 Hallucination Detection.",
+    "testCount": 60,
+    "baselineScore": 99.67,
+    "targetScore": 100.0,
+    "slug": "polish-oai-2025-stage1-hallucination-detection",
+    "testInputPath": "/benchmarks/polish-oai-2025-stage1-hallucination-detection/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/polish-oai-2025-stage1-hallucination-detection/sample_submission.csv",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,prob_true\nhal_0000,0.6136\nhal_0001,0.347\nhal_0002,0.7867\nhal_0003,0.0785\nhal_0004,0.6071\nhal_0005,0.3592\nhal_0006,0.726\n... (53 dòng nữa)"
+  },
+  "roai-2025-national-human-vs-ai-text": {
+    "family": "roc_auc",
+    "metricName": "ROC-AUC",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{AUC} = \\text{ROC-AUC}(y_{\\text{AI}}, \\hat{p}_{\\text{AI}})$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "prob_ai"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,prob_ai` (`prob_ai` ∈ `[0, 1]`, xác suất văn bản do LLM sinh ra).",
+    "sourceNote": "Bộ test đa ngôn ngữ mô phỏng ROAI 2025 National Round (Human vs AI Text).",
+    "testCount": 60,
+    "baselineScore": 94.67,
+    "targetScore": 100.0,
+    "slug": "roai-2025-national-human-vs-ai-text",
+    "testInputPath": "/benchmarks/roai-2025-national-human-vs-ai-text/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/roai-2025-national-human-vs-ai-text/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,prob_ai\ntxt_0000,0.3397\ntxt_0001,0.7993\ntxt_0002,0.4061\ntxt_0003,0.6889\ntxt_0004,0.0511\ntxt_0005,0.7396\ntxt_0006,0.2921\n... (53 dòng nữa)"
+  },
+  "usnaao-2025-round1-prob3-titanic": {
+    "family": "roc_auc",
+    "metricName": "ROC-AUC (kèm Accuracy)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{AUC} = \\text{ROC-AUC}(y, \\hat{p}), \\quad \\text{Acc} = \\frac{1}{N}\\sum \\mathbb{1}[\\mathbb{1}[\\hat{p}_i \\ge 0.5] = y_i]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "PassengerId",
+      "Survived"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `PassengerId,Survived` (`Survived` có thể là xác suất `[0,1]` hoặc nhãn `{0,1}`).",
+    "sourceNote": "Đúng lược đồ cột `PassengerId,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked` của US-NAAO 2025 Round 1 Problem 3.",
+    "testCount": 80,
+    "baselineScore": 73.77,
+    "targetScore": 100.0,
+    "slug": "usnaao-2025-round1-prob3-titanic",
+    "testInputPath": "/benchmarks/usnaao-2025-round1-prob3-titanic/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/usnaao-2025-round1-prob3-titanic/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "PassengerId,Survived\n1001,0.5922\n1002,0.3319\n1003,0.2558\n1004,0.7892\n1005,0.0299\n1006,0.0574\n1007,0.0436\n... (73 dòng nữa)"
+  },
+  "roai-2025-county-tabular-nitro": {
+    "family": "log_loss",
+    "metricName": "Binary Log Loss",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{LogLoss} = -\\frac{1}{N} \\sum_{i=1}^{N}\\left[y_i \\log \\hat{p}_i + (1-y_i)\\log(1-\\hat{p}_i)\\right]$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "probability"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,probability` (`probability` ∈ `[0, 1]`). Càng nhỏ càng tốt (0.0 là hoàn hảo; 0.693 là đoán đều 0.5).",
+    "sourceNote": "Bộ test dạng bảng 6 đặc trưng mô phỏng Nitro AI Judge (ROAI 2025 OJIA).",
+    "testCount": 80,
+    "baselineScore": 19.98,
+    "targetScore": 100.0,
+    "slug": "roai-2025-county-tabular-nitro",
+    "testInputPath": "/benchmarks/roai-2025-county-tabular-nitro/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/roai-2025-county-tabular-nitro/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,probability\nnitro_0000,0.5388\nnitro_0001,0.4258\nnitro_0002,0.5557\nnitro_0003,0.2558\nnitro_0004,0.4478\nnitro_0005,0.4679\nnitro_0006,0.6855\n... (73 dòng nữa)"
+  },
+  "polish-oai-2025-stage1-ecg-anomaly": {
+    "family": "scaled_balanced_accuracy",
+    "metricName": "Scaled Balanced Accuracy (0–100)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score}(\\text{BA}) = \\begin{cases} 0 & \\text{BA} \\le 0.75 \\\\ 100 & \\text{BA} \\ge 0.98 \\\\ 100 \\cdot \\frac{\\text{BA} - 0.75}{0.23} & \\text{còn lại} \\end{cases}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "sample_id",
+      "label"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `sample_id,label` (`label` ∈ `{0, 1, 2, 3}` tương ứng 4 nhịp tim ECG).",
+    "sourceNote": "Áp dụng **đúng công thức chấm piecewise** của Polish OAI 2025 Stage 1 ECG Anomaly.",
+    "testCount": 80,
+    "baselineScore": 59.78,
+    "targetScore": 100.0,
+    "slug": "polish-oai-2025-stage1-ecg-anomaly",
+    "testInputPath": "/benchmarks/polish-oai-2025-stage1-ecg-anomaly/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/polish-oai-2025-stage1-ecg-anomaly/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "sample_id,label\necg_0000,0\necg_0001,1\necg_0002,2\necg_0003,3\necg_0004,0\necg_0005,1\necg_0006,2\n... (73 dòng nữa)"
+  },
+  "aicc-round1-autocorrect": {
+    "family": "cer",
+    "metricName": "Character Error Rate (CER)",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{CER} = \\frac{\\sum_i \\text{mismatches}(\\hat{s}_i, s_i)}{\\sum_i |s_i|}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "text"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `id,text`. Đúng gợi ý đề AICC Autocorrect: chuỗi đầu ra **cùng độ dài** với chuỗi nhiễu đầu vào.",
+    "sourceNote": "16 câu kiểm thử có hoán vị ký tự liền kề cùng độ dài, đúng bản chất đề AICC Round 1 Autocorrect (baseline CER ~0.015–0.036).",
+    "testCount": 16,
+    "baselineScore": 91.43,
+    "targetScore": 100.0,
+    "slug": "aicc-round1-autocorrect",
+    "testInputPath": "/benchmarks/aicc-round1-autocorrect/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round1-autocorrect/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,text\ntxt_0000,the quick brown fox jumps voer the lazy dog near the quiet river bank\ntxt_0001,neural networks learn distributed representations directly from raw data\ntxt_0002,gradient desecnt minimizes the empirical risk across training batches\ntxt_0003,attention mechanisms weigh contextual tokens in parallel computations\ntxt_0004,validation accuracy guides early stopping and hyperparameter utning\ntxt_0005,encoder only models preserve exact character length for local fixes\ntxt_0006,regularization techniques prevent overfittign on limited olympiad sets\n... (9 dòng nữa)"
+  },
+  "aicc-round2-audio-demixing": {
+    "family": "regression",
+    "metricName": "Mean Squared Error (MSE)",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{MSE} = \\frac{1}{4N} \\sum_{i,c} (\\hat{y}_{i,c} - y_{i,c})^2$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "sample_id",
+      "vocals",
+      "drums",
+      "bass",
+      "other"
+    ],
+    "schemaDescription": "CSV gồm các cột `sample_id,vocals,drums,bass,other` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Bộ test 40 mẫu tách nguồn âm thanh 4 kênh (`vocals, drums, bass, other`) mô phỏng AICC Round 2 Audio Demixing.",
+    "testCount": 40,
+    "baselineScore": 87.63,
+    "targetScore": 100.0,
+    "slug": "aicc-round2-audio-demixing",
+    "testInputPath": "/benchmarks/aicc-round2-audio-demixing/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round2-audio-demixing/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "sample_id,vocals,drums,bass,other\nmix_0000,-0.3045,0.4697,0.0727,0.0406\nmix_0001,0.9694,0.4148,-0.168,-0.6072\nmix_0002,-0.7081,-0.4384,0.962,-0.7804\nmix_0003,-0.1256,0.4494,0.849,-0.2084\nmix_0004,0.205,-1.0025,0.6048,-0.4149\nmix_0005,0.2687,-0.0735,-0.8383,0.984\nmix_0006,0.0808,0.0322,-0.9917,-0.2186\n... (33 dòng nữa)"
+  },
+  "aicc-round3-tabular-energy-consumption": {
+    "family": "regression",
+    "metricName": "RMSE (kWh)",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{RMSE} = \\sqrt{\\frac{1}{N} \\sum_{i=1}^{N} (\\hat{y}_i - y_i)^2}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "timestamp_id",
+      "energy_kwh"
+    ],
+    "schemaDescription": "CSV gồm các cột `timestamp_id,energy_kwh` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Bộ test 60 mốc thời gian phụ tải điện (AICC Round 3 Tabular Energy Consumption).",
+    "testCount": 60,
+    "baselineScore": 77.44,
+    "targetScore": 100.0,
+    "slug": "aicc-round3-tabular-energy-consumption",
+    "testInputPath": "/benchmarks/aicc-round3-tabular-energy-consumption/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/aicc-round3-tabular-energy-consumption/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "timestamp_id,energy_kwh\nts_0000,107.138\nts_0001,92.838\nts_0002,92.196\nts_0003,131.231\nts_0004,93.291\nts_0005,121.197\nts_0006,140.564\n... (53 dòng nữa)"
+  },
+  "ioai-2024-scientific-ml-lost-in-hyperspace": {
+    "family": "regression",
+    "metricName": "Mean 3-Target RMSE",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{RMSE} = \\sqrt{\\frac{1}{3N} \\sum_{i=1}^{N} \\sum_{m=1}^{3} (\\hat{y}_{i,m} - y_{i,m})^2}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "prop_1",
+      "prop_2",
+      "prop_3"
+    ],
+    "schemaDescription": "CSV gồm các cột `id,prop_1,prop_2,prop_3` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Mô phỏng 3 thuộc tính mục tiêu của hypercube đối xứng trong IOAI 2024 Lost in Hyperspace.",
+    "testCount": 50,
+    "baselineScore": 70.44,
+    "targetScore": 100.0,
+    "slug": "ioai-2024-scientific-ml-lost-in-hyperspace",
+    "testInputPath": "/benchmarks/ioai-2024-scientific-ml-lost-in-hyperspace/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/ioai-2024-scientific-ml-lost-in-hyperspace/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,prop_1,prop_2,prop_3\ncube_0000,0.4225,1.3375,1.6893\ncube_0001,3.481,-1.7994,0.3872\ncube_0002,2.3168,1.2249,0.3488\ncube_0003,2.2225,0.0483,-0.2871\ncube_0004,3.2826,-0.3508,3.5698\ncube_0005,4.1868,3.5307,-0.8721\ncube_0006,-3.9684,0.462,-0.1563\n... (43 dòng nữa)"
+  },
+  "ioai-2025-scientific-chicken-counting": {
+    "family": "regression",
+    "metricName": "MAE (Chicken Count)",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{MAE} = \\frac{1}{N} \\sum_{i=1}^{N} |\\hat{c}_i - c_i|$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "image_id",
+      "count"
+    ],
+    "schemaDescription": "CSV gồm các cột `image_id,count` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Đếm tổng số gà (tương đương tổng density map) đúng mô tả IOAI 2025 Chicken Counting.",
+    "testCount": 50,
+    "baselineScore": 78.04,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-chicken-counting",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-chicken-counting/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-chicken-counting/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "image_id,count\nfarm_0000,86.02\nfarm_0001,3.54\nfarm_0002,74.83\nfarm_0003,72.33\nfarm_0004,79.85\nfarm_0005,52.91\nfarm_0006,73.96\n... (43 dòng nữa)"
+  },
+  "iaio-2025-practical-coding-flash-attention": {
+    "family": "regression",
+    "metricName": "MSE & Tolerance 1e-5",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{MSE} = \\frac{1}{Nd_k}\\|O_{\\text{tiled}} - O_{\\text{ref}}\\|_F^2, \\quad \\max_{i,j}|O - O_{\\text{ref}}| \\le 10^{-5}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "row_id",
+      "o_0",
+      "o_1",
+      "o_2",
+      "o_3"
+    ],
+    "schemaDescription": "Tải ma trận `Q, K, V` từ `test_input.json`, tính Online-Softmax Tiled Attention và xuất CSV 5 cột `row_id,o_0,o_1,o_2,o_3` (`row_00`..`row_11`).",
+    "sourceNote": "Đáp án chuẩn **tính giải tích chính xác** từ `Q, K, V` theo đúng đề IAIO 2025 FlashAttention (dung sai `1e-5`).",
+    "testCount": 12,
+    "baselineScore": 98.64,
+    "targetScore": 100.0,
+    "slug": "iaio-2025-practical-coding-flash-attention",
+    "testInputPath": "/benchmarks/iaio-2025-practical-coding-flash-attention/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/iaio-2025-practical-coding-flash-attention/sample_submission.csv",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "row_id,o_0,o_1,o_2,o_3\nrow_00,0.14814356,0.36383007,-0.27382729,-0.42455969\nrow_01,0.59901198,0.44424544,-0.54737754,-0.69205473\nrow_02,0.41246915,0.36399396,-0.19494916,-0.54554305\nrow_03,0.58014947,0.57698951,0.05818419,-0.31533325\nrow_04,0.336613,0.33732122,-0.14131403,-0.1672756\nrow_05,0.23845924,0.4236723,-0.17302616,-0.38211617\nrow_06,0.11447676,0.52425601,-0.50992602,-0.83080457\n... (5 dòng nữa)"
+  },
+  "usnaao-2025-round1-prob1-spectral": {
+    "family": "regression",
+    "metricName": "RMSE (Exact Spectral Fibonacci)",
+    "direction": "lower",
+    "formulaLatex": "$$F_n = F_{n-1} + F_{n-2},\\; F_0=3,\\; F_1=1 \\quad (\\text{RMSE})$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "n",
+      "F_n"
+    ],
+    "schemaDescription": "CSV gồm các cột `n,F_n` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Đáp án chuẩn **chính xác tuyệt đối** cho dãy $F_n$ ($F_0=3, F_1=1, n=0..24$) đúng đề US-NAAO 2025 Round 1 Problem 1.",
+    "testCount": 25,
+    "baselineScore": 89.9,
+    "targetScore": 100.0,
+    "slug": "usnaao-2025-round1-prob1-spectral",
+    "testInputPath": "/benchmarks/usnaao-2025-round1-prob1-spectral/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/usnaao-2025-round1-prob1-spectral/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "n,F_n\n0,3.0\n1,1.0\n2,4.0\n3,5.0\n4,9.0\n5,14.0\n6,23.0\n... (18 dòng nữa)"
+  },
+  "usnaao-2025-round1-prob2-neural-nets": {
+    "family": "regression",
+    "metricName": "MSE vs sin(2πx)",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{MSE} = \\frac{1}{N} \\sum_{i=1}^{N} (\\hat{y}(x_i) - \\sin(2\\pi x_i))^2$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "sample_id",
+      "y_pred"
+    ],
+    "schemaDescription": "CSV gồm các cột `sample_id,y_pred` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Đáp án chuẩn giải tích $y = \\sin(2\\pi x)$ trên 50 điểm $[0,1]$ đúng đề US-NAAO 2025 Round 1 Problem 2 Part 12–13.",
+    "testCount": 50,
+    "baselineScore": 97.66,
+    "targetScore": 100.0,
+    "slug": "usnaao-2025-round1-prob2-neural-nets",
+    "testInputPath": "/benchmarks/usnaao-2025-round1-prob2-neural-nets/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/usnaao-2025-round1-prob2-neural-nets/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "sample_id,y_pred\npt_000,-0.112052\npt_001,0.073498\npt_002,0.343919\npt_003,0.191756\npt_004,0.584345\npt_005,0.578225\npt_006,0.611075\n... (43 dòng nữa)"
+  },
+  "usnaao-2025-round2-prob1-vision": {
+    "family": "regression",
+    "metricName": "MSE vs Exact Heat PDE",
+    "direction": "lower",
+    "formulaLatex": "$$u(t,x) = e^{-0.1\\pi^2 t}\\sin(\\pi x), \\quad \\text{MSE} = \\frac{1}{N}\\sum (\\hat{u}_i - u_i)^2$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "point_id",
+      "u_pred"
+    ],
+    "schemaDescription": "CSV gồm các cột `point_id,u_pred` (số thực hữu hạn, không NaN/Inf).",
+    "sourceNote": "Đáp án chuẩn **giải tích chính xác** phương trình truyền nhiệt 1D ($\u0007lpha=0.1$) đúng đề US-NAAO 2025 Round 2 Problem 1 (HeatPINN).",
+    "testCount": 50,
+    "baselineScore": 97.71,
+    "targetScore": 100.0,
+    "slug": "usnaao-2025-round2-prob1-vision",
+    "testInputPath": "/benchmarks/usnaao-2025-round2-prob1-vision/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/usnaao-2025-round2-prob1-vision/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "point_id,u_pred\np_000,-0.01307\np_001,0.396115\np_002,0.642787\np_003,0.815488\np_004,0.936814\np_005,0.948327\np_006,0.885781\n... (43 dòng nữa)"
+  },
+  "noai-2024-finals-pendulum-motion": {
+    "family": "pendulum_exp_score",
+    "metricName": "NOAI 5-Param Exp Score",
+    "direction": "higher",
+    "formulaLatex": "$$S = \\frac{1}{5}\\Big(e^{-10|\\Delta l|} + e^{-10|\\Delta \\mu|} + e^{-|\\Delta F|} + e^{-10|\\Delta t_{\\text{zero}}|} + e^{-10|\\Delta t_F|}\\Big)$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "l",
+      "miu",
+      "F",
+      "t_nextzerotheta",
+      "t_Fput"
+    ],
+    "schemaDescription": "CSV gồm 1 dòng kết quả với đúng 5 cột `l,miu,F,t_nextzerotheta,t_Fput`.",
+    "sourceNote": "Dữ liệu `t,theta` được tích phân bằng **RK4 chính xác** từ phương trình con lắc có cản & ngoại lực $F$ bật tại $t_F$, kèm vùng khuyết dữ liệu `[3.1, 3.8]s` đúng đề NOAI 2024.",
+    "testCount": 53,
+    "baselineScore": 83.49,
+    "targetScore": 100.0,
+    "slug": "noai-2024-finals-pendulum-motion",
+    "testInputPath": "/benchmarks/noai-2024-finals-pendulum-motion/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/noai-2024-finals-pendulum-motion/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "l,miu,F,t_nextzerotheta,t_Fput\n1.27,0.175,0.98,6.1895,3.37"
+  },
+  "aicc-round2-satellite-landcover": {
+    "family": "segmentation",
+    "mode": "mean_iou",
+    "metricName": "Mean IoU (5 classes)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{mIoU} = \\frac{1}{|C|} \\sum_{c \\in C} \\frac{|P_c \\cap G_c|}{|P_c \\cup G_c|}$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].id",
+      "predictions[].mask"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"id\": \"sat_00\", \"mask\": [0..4] (144 ints)}]}` (lưới 12×12 trải phẳng).",
+    "sourceNote": "8 ảnh phân đoạn lớp phủ vệ tinh 5 lớp kích thước 12×12 mô phỏng AICC Round 2 Satellite Landcover.",
+    "testCount": 8,
+    "baselineScore": 65.72,
+    "targetScore": 100.0,
+    "slug": "aicc-round2-satellite-landcover",
+    "testInputPath": "/benchmarks/aicc-round2-satellite-landcover/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/aicc-round2-satellite-landcover/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\"predictions\": [{\"id\": \"sat_00\", \"mask\": [0, 0, 0, 0, 0, 2, 1, 1, 1, 2, 2, 3, 0, 0, 0, 2, 2, 1, 2, 2, 2, 2, 2, 2, 0, 1, 1, 1, 1, 1, 2, 3, 3, 2, 2, 3, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 4, 1, 1, 3, 2, 2, 2, 2, 3, 3, 3, 3, 3, 2, 3, 2, 2, 2, 3, 3, 3, 3, 3, 4, 0, 2, 2, 2, 4, 3, 3, 3, 3, 0, 4, 0, 4, 2, 3, 3, 3, 3, 3, 4, 0, 4, 0, 4, 1, 3, 4, 3, 4, 4, 4, 0, 4, 4, 0, 0, 1, 3, 3, 4, 4, 4, 4, 4, 1, 0, 0, 0, 0, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 1, 1, 4, 0, 4, 1, 1, 0, 0, 1, 2, 1, 1, 2]}, {\"id\": \"sat_01\", \"mask\": [0, 0, 0, 0, 1, 2, 1, 1, 1, 2, 2, 2, 0, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2, 2, 3, 3, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3, 3, 3, 3, 1, 2, 2, 3, 2, 2, 3, 3, 3, 3, 4, 4, 2, 2, 2, 2, 3, 3, 3, 4, 3, 4, 4, 4, 2, 2, 3, 3, 3, 3, 4, 4, 0, 4, 4, 4, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 1, 1, 3, 4, 3, 4, 0, 4, 4, 4, 0, 0, 0, 1, 3, 0, 4, 4, 4, 4, 1, 0, 0, 0, 0, 1, 4, 0, 0, 4, 1, 0, 0, 0, 0, 1, 1, 1, 4, 0, 0, 0, 0, 0, 1, 2, 1, 1, 1, 1]}, {\"id\": \"sat_02\", \"mask\": [0, 0, 0, 1, 2, 2, 1, 1, 2, 2, 2, 3, 0, 1, 1, 1, 1, 1, 2, 2, 3, 2, 2, 4, 1, 1, 1, 1, 2, 2, 3, 2, 2, 4, 3, 3, 1, 1, 3, 2, 2, 2, 3, 4, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 3, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 2, 3, 3, 3, 3, 4, 4, 0, 4, 4, 4, 0, 3, 3, 3, 3, 4, 4, 0, 0, 4, 0, 0, 0, 3, 4, 4, 4, 4, 4, 4, 0, 0, 1, 1, 0, 4, 4, 4, 0, 4, 0, 0, 0, 0, 0, 1, 1, 4, 4, 0, 0, 1, 1, 0, 0, 2, 1, 1, 1, 4, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2]}, {\"id\": \"sat_03\", \"mask\": [0, 1, 2, 1, 1, 2, 1, 2, 2, 2, 2, 2, 1, 2, 1, 1, 1, 3, 2, 3, 2, 2, 3, 3, 1, 1, 1, 2, 3, 2, 3, 2, 3, 3, 3, 3, 1, 3, 2, 2, 2, 2, 3, 3, 3, 3, 3, 0, 2, 2, 2, 2, 4, 4, 3, 3, 3, 4, 4, 0, 3, 3, 3, 4, 3, 3, 3, 4, 4, 4, 4, 0, 3, 3, 3, 3, 4, 4, 0, 4, 4, 4, 0, 0, 3, 3, 3, 4, 4, 4, 0, 4, 0, 1, 0, 0, 4, 0, 4, 0, 4, 0, 1, 0, 0, 0, 0, 1, 4, 4, 4, 4, 1, 0, 0, 0, 1, 2, 1, 1, 4, 0, 0, 0, 0, 1, 0, 2, 2, 2, 1, 1, 1, 0, 0, 0, 1, 1, 1, 2, 1, 1, 2, 3]}, {\"id\": \"sat_04\", \"mask\": [0, 1, 1, 2, 2, 1, 3, 3, 3, 2, 2, 3, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 4, 3, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 2, 2, 2, 4, 3, 3, 3, 4, 4, 4, 0, 0, 2, 3, 3, 3, 4, 3, 4, 4, 4, 4, 4, 1, 4, 4, 3, 4, 4, 4, 0, 0, 4, 0, 0, 0, 3, 3, 4, 0, 0, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 0, 0, 0, 0, 1, 1, 1, 4, 0, 4, 0, 0, 0, 0, 0, 2, 1, 1, 1, 4, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 3, 0, 1, 1, 0, 1, 1, 1, 1, 1, 2, 3, 3]}, {\"id\": \"sat_05\", \"mask\": [1, 1, 1, 1, 1, 2, 2, 2, 3, 2, 3, 3, 1, 1, 1, 2, 3, 2, 3, 2, 3, 3, 3, 3, 1, 2, 3, 2, 3, 2, 3, 3, 3, 3, 3, 4, 2, 2, 2, 2, 3, 4, 3, 3, 3, 0, 0, 4, 3, 2, 3, 4, 4, 4, 3, 4, 4, 0, 4, 4, 3, 4, 4, 3, 3, 4, 4, 4, 4, 4, 0, 0, 3, 3, 3, 0, 4, 4, 4, 4, 0, 0, 0, 0, 4, 4, 4, 4, 0, 4, 0, 0, 0, 0, 1, 1, 4, 4, 4, 4, 1, 0, 0, 0, 0, 2, 1, 1, 4, 4, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 2, 1, 2, 3, 2, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 3, 2]}, {\"id\": \"sat_06\", \"mask\": [1, 2, 1, 2, 3, 2, 2, 2, 2, 3, 3, 3, 2, 1, 2, 3, 3, 2, 2, 3, 3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 4, 3, 4, 3, 4, 0, 2, 3, 2, 3, 3, 3, 3, 3, 4, 4, 0, 4, 2, 3, 4, 3, 3, 3, 4, 4, 4, 0, 4, 0, 4, 3, 3, 3, 4, 4, 4, 0, 4, 0, 0, 0, 3, 3, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 0, 4, 4, 4, 4, 0, 0, 0, 0, 0, 1, 2, 4, 4, 4, 0, 0, 0, 0, 0, 1, 2, 2, 1, 4, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 2, 0, 1, 0, 0, 1, 1, 2, 1, 2, 2, 2, 2, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2]}, {\"id\": \"sat_07\", \"mask\": [1, 1, 1, 3, 2, 2, 2, 3, 3, 3, 3, 3, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 3, 2, 2, 3, 3, 3, 3, 4, 3, 4, 4, 4, 3, 2, 4, 3, 4, 3, 3, 0, 4, 0, 4, 4, 3, 3, 3, 3, 3, 4, 4, 0, 4, 4, 0, 0, 3, 4, 3, 4, 4, 4, 0, 4, 0, 1, 0, 0, 3, 4, 0, 4, 4, 0, 0, 1, 1, 0, 0, 1, 4, 4, 4, 4, 1, 1, 0, 1, 1, 1, 1, 1, 4, 4, 0, 1, 0, 0, 1, 1, 1, 2, 1, 1, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 2, 2, 0, 0, 0, 1, 1, 1, 2, 1, 2, 2, 2, 2, 1, 1, 2, 1, 2, 1, 2, 3, 2, 2, 3, 3]}]}"
+  },
+  "ioai-2025-scientific-athome-radar": {
+    "family": "segmentation",
+    "mode": "weighted_acc",
+    "metricName": "Weighted Pixel Accuracy (1 : 1500)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{1 \\cdot N_{\\text{bg\\_ok}} + 1500 \\cdot N_{\\text{target\\_ok}}}{1 \\cdot N_{\\text{bg}} + 1500 \\cdot N_{\\text{target}}}$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].id",
+      "predictions[].mask"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"id\": \"radar_ah_00\", \"mask\": [0|1] (256 ints)}]}` (lưới 16×16).",
+    "sourceNote": "Áp dụng **đúng trọng số 1 : 1500** theo đề gốc IOAI 2025 At-Home Radar.",
+    "testCount": 6,
+    "baselineScore": 83.93,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-athome-radar",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-athome-radar/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-athome-radar/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\"predictions\": [{\"id\": \"radar_ah_00\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_ah_01\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_ah_02\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_ah_03\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_ah_04\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_ah_05\", \"mask\": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}]}"
+  },
+  "ioai-2025-scientific-radar": {
+    "family": "segmentation",
+    "mode": "weighted_acc",
+    "metricName": "Weighted Pixel Accuracy (1 : 50 : 50)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{1 \\cdot N_{\\text{bg\\_ok}} + 50 \\cdot N_{\\text{wall\\_ok}} + 50 \\cdot N_{\\text{human\\_ok}}}{1 \\cdot N_{\\text{bg}} + 50 \\cdot N_{\\text{wall}} + 50 \\cdot N_{\\text{human}}}$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].id",
+      "predictions[].mask"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"id\": \"radar_os_00\", \"mask\": [0|1|2] (256 ints)}]}` (`0`=nền, `1`=tường, `2`=người).",
+    "sourceNote": "Áp dụng **đúng trọng số 1 : 50 : 50** theo đề gốc IOAI 2025 On-Site Radar.",
+    "testCount": 6,
+    "baselineScore": 79.17,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-radar",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-radar/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-radar/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\"predictions\": [{\"id\": \"radar_os_00\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_os_01\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_os_02\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_os_03\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_os_04\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"radar_os_05\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}]}"
+  },
+  "ioai-2025-scientific-athome-weather": {
+    "family": "segmentation",
+    "mode": "weather_dice_rain",
+    "metricName": "Composite (0.5 Dice + 0.5 Rain Acc)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{\\text{Mean Dice} + \\text{Image-level Rain Acc}}{2}$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].id",
+      "predictions[].mask"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"id\": \"goes_00\", \"mask\": [0|1] (144 ints)}]}` (1=mưa, 0=không mưa).",
+    "sourceNote": "Áp dụng **đúng công thức kép Mean Dice + Image-level Rain Accuracy** của IOAI 2025 Weather.",
+    "testCount": 8,
+    "baselineScore": 48.75,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-athome-weather",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-athome-weather/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-athome-weather/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\"predictions\": [{\"id\": \"goes_00\", \"mask\": [0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0]}, {\"id\": \"goes_01\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"goes_02\", \"mask\": [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]}, {\"id\": \"goes_03\", \"mask\": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0]}, {\"id\": \"goes_04\", \"mask\": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]}, {\"id\": \"goes_05\", \"mask\": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"goes_06\", \"mask\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {\"id\": \"goes_07\", \"mask\": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}]}"
+  },
+  "polish-oai-2025-stage1-coin-counter": {
+    "family": "detection_map",
+    "metricName": "mAP@IoU=0.5 (9 Coin Classes)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{mAP}_{0.5} = \\frac{1}{|C|} \\sum_{c=0}^{8} \\text{AP}_c(\\text{IoU} \\ge 0.5)$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].image_id",
+      "predictions[].boxes [x1,y1,x2,y2,cls,score]"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"image_id\": \"coin_img_00\", \"boxes\": [[x1,y1,x2,y2,cls,score], ...]}]}` (`cls` ∈ `0..8`).",
+    "sourceNote": "Áp dụng đúng metric **mAP@0.5** phát hiện 9 mệnh giá đồng xu của Polish OAI 2025 Stage 1 Coin Counter.",
+    "testCount": 10,
+    "baselineScore": 81.11,
+    "targetScore": 100.0,
+    "slug": "polish-oai-2025-stage1-coin-counter",
+    "testInputPath": "/benchmarks/polish-oai-2025-stage1-coin-counter/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/polish-oai-2025-stage1-coin-counter/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\n  \"predictions\": [\n    {\n      \"image_id\": \"coin_img_00\",\n      \"boxes\": [\n        [\n          123,\n          62,\n... (270 dòng nữa)"
+  },
+  "ioai-2025-scientific-pixel": {
+    "family": "pixel_crop",
+    "metricName": "Constrained Crop Accuracy (≤ 6.25%)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score}_i = \\mathbb{1}\\!\\left[\\frac{\\text{Area}(\\text{crop}_i)}{224^2} \\le 0.0625\\right] \\cdot \\mathbb{1}[\\text{overlap} \\ge 0.5] \\cdot \\mathbb{1}[\\hat{y}_i = y_i]$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "image_id",
+      "x1",
+      "y1",
+      "x2",
+      "y2",
+      "label"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"image_id\": \"wild_00\", \"x1\": 50, \"y1\": 50, \"x2\": 100, \"y2\": 100, \"label\": \"cat\"}]}`. Diện tích crop bắt buộc **≤ 3136 px (6.25%)**.",
+    "sourceNote": "Đúng ràng buộc **diện tích ≤ 6.25% ảnh 224×224** của đề gốc IOAI 2025 Pixel.",
+    "testCount": 20,
+    "baselineScore": 70.0,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-pixel",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-pixel/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-pixel/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\n  \"predictions\": [\n    {\n      \"image_id\": \"wild_00\",\n      \"x1\": 73,\n      \"y1\": 86,\n      \"x2\": 123,\n      \"y2\": 136,\n... (156 dòng nữa)"
+  },
+  "ioai-2025-scientific-athome-chameleon": {
+    "family": "hits_ndcg_10",
+    "metricName": "0.9 × Hits@10 + 0.1 × NDCG@10",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = 0.9 \\cdot \\text{Hits@10} + 0.1 \\cdot \\frac{\\mathbb{1}[\\text{rank} \\le 10]}{\\log_2(\\text{rank} + 1)}$$",
+    "submissionFormat": "jsonl",
+    "acceptedExtensions": [
+      ".jsonl",
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "guesses (≤10 words)"
+    ],
+    "schemaDescription": "JSONL mỗi dòng: `{\"id\": \"...\", \"guesses\": [\"word1\", ..., \"word10\"]}` (không phân biệt hoa/thường).",
+    "sourceNote": "Đúng công thức **0.9 × Hits@10 + 0.1 × NDCG@10** theo đề gốc IOAI 2025 Chameleon.",
+    "testCount": 20,
+    "baselineScore": 57.76,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-athome-chameleon",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-athome-chameleon/test_input.jsonl",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-athome-chameleon/sample_submission.jsonl",
+    "testFilename": "test_input.jsonl",
+    "sampleFilename": "sample_submission.jsonl",
+    "samplePreview": "{\"id\": \"cham_00\", \"guesses\": [\"sunflower\", \"fossil\", \"violin\", \"xylophone\", \"whale\", \"compass\", \"cactus\", \"harbor\", \"rocket\", \"bridge\"]}\n{\"id\": \"cham_01\", \"guesses\": [\"bridge\", \"dinosaur\", \"compass\", \"diamond\", \"pyramid\", \"harbor\", \"windmill\", \"whale\", \"fossil\", \"sunflower\"]}\n{\"id\": \"cham_02\", \"guesses\": [\"feather\", \"ambulance\", \"xylophone\", \"bicycle\", \"fossil\", \"windmill\", \"lantern\", \"dinosaur\", \"library\", \"whale\"]}\n{\"id\": \"cham_03\", \"guesses\": [\"pyramid\", \"anchor\", \"orchestra\", \"ambulance\", \"compass\", \"carousel\", \"bridge\", \"cactus\", \"glacier\", \"dinosaur\"]}\n{\"id\": \"cham_04\", \"guesses\": [\"feather\", \"lantern\", \"sunflower\", \"dinosaur\", \"telescope\", \"volcano\", \"bridge\", \"anchor\", \"canyon\", \"magnet\"]}\n{\"id\": \"cham_05\", \"guesses\": [\"volcano\", \"bicycle\", \"rocket\", \"windmill\", \"orchestra\", \"submarine\", \"library\", \"dinosaur\", \"harbor\", \"bridge\"]}\n{\"id\": \"cham_06\", \"guesses\": [\"orchestra\", \"penguin\", \"feather\", \"sunflower\", \"ambulance\", \"harbor\", \"glacier\", \"bridge\", \"windmill\", \"diamond\"]}\n{\"id\": \"cham_07\", \"guesses\": [\"carousel\", \"magnet\", \"pyramid\", \"violin\", \"telescope\", \"library\", \"whale\", \"harbor\", \"anchor\", \"tornado\"]}\n... (12 dòng nữa)"
+  },
+  "ioai-2025-scientific-concepts": {
+    "family": "hits_ndcg_10",
+    "metricName": "0.9 × Hits@10 + 0.1 × NDCG@10",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = 0.9 \\cdot \\text{Hits@10} + 0.1 \\cdot \\frac{\\mathbb{1}[\\text{rank} \\le 10]}{\\log_2(\\text{rank} + 1)}$$",
+    "submissionFormat": "jsonl",
+    "acceptedExtensions": [
+      ".jsonl",
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "guesses (≤10 words)"
+    ],
+    "schemaDescription": "JSONL mỗi dòng: `{\"id\": \"...\", \"guesses\": [\"word1\", ..., \"word10\"]}` (không phân biệt hoa/thường).",
+    "sourceNote": "Đúng công thức **Hits@10 + NDCG@10** (top-10 dự đoán từ vựng) của IOAI 2025 Concepts.",
+    "testCount": 20,
+    "baselineScore": 57.76,
+    "targetScore": 100.0,
+    "slug": "ioai-2025-scientific-concepts",
+    "testInputPath": "/benchmarks/ioai-2025-scientific-concepts/test_input.jsonl",
+    "sampleSubmissionPath": "/benchmarks/ioai-2025-scientific-concepts/sample_submission.jsonl",
+    "testFilename": "test_input.jsonl",
+    "sampleFilename": "sample_submission.jsonl",
+    "samplePreview": "{\"id\": \"conc_00\", \"guesses\": [\"sunflower\", \"tornado\", \"bicycle\", \"harbor\", \"telescope\", \"bridge\", \"whale\", \"compass\", \"pyramid\", \"magnet\"]}\n{\"id\": \"conc_01\", \"guesses\": [\"ambulance\", \"dinosaur\", \"fossil\", \"glacier\", \"telescope\", \"bridge\", \"volcano\", \"penguin\", \"rocket\", \"cactus\"]}\n{\"id\": \"conc_02\", \"guesses\": [\"pyramid\", \"bicycle\", \"xylophone\", \"dinosaur\", \"lantern\", \"penguin\", \"submarine\", \"whale\", \"violin\", \"carousel\"]}\n{\"id\": \"conc_03\", \"guesses\": [\"cactus\", \"canyon\", \"bridge\", \"ambulance\", \"pyramid\", \"library\", \"feather\", \"fossil\", \"bicycle\", \"whale\"]}\n{\"id\": \"conc_04\", \"guesses\": [\"dinosaur\", \"rocket\", \"tornado\", \"ambulance\", \"telescope\", \"library\", \"canyon\", \"windmill\", \"carousel\", \"diamond\"]}\n{\"id\": \"conc_05\", \"guesses\": [\"volcano\", \"tornado\", \"cactus\", \"submarine\", \"orchestra\", \"bicycle\", \"bridge\", \"penguin\", \"glacier\", \"rocket\"]}\n{\"id\": \"conc_06\", \"guesses\": [\"cactus\", \"penguin\", \"pyramid\", \"volcano\", \"canyon\", \"windmill\", \"whale\", \"xylophone\", \"ambulance\", \"dinosaur\"]}\n{\"id\": \"conc_07\", \"guesses\": [\"tornado\", \"compass\", \"pyramid\", \"carousel\", \"feather\", \"violin\", \"glacier\", \"anchor\", \"submarine\", \"cactus\"]}\n... (12 dòng nữa)"
+  },
+  "polish-oai-2025-stage2-source-extraction": {
+    "family": "scifact_retrieval",
+    "metricName": "0.5 × MRR@5 + 0.5 × Verdict Macro F1",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = 0.5 \\cdot \\text{MRR@5} + 0.5 \\cdot \\text{MacroF1}(\\text{verdict})$$",
+    "submissionFormat": "jsonl",
+    "acceptedExtensions": [
+      ".jsonl",
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "claim_id",
+      "doc_ids (≤5)",
+      "verdict"
+    ],
+    "schemaDescription": "JSONL mỗi dòng: `{\"claim_id\": \"claim_00\", \"doc_ids\": [\"doc_001\", ...], \"verdict\": \"SUPPORT\"|\"CONTRADICT\"|\"NEI\"}`.",
+    "sourceNote": "Mô phỏng đúng bài toán truy xuất nguồn & xác thực khoa học SciFact (Polish OAI 2025 Stage 2).",
+    "testCount": 20,
+    "baselineScore": 67.42,
+    "targetScore": 100.0,
+    "slug": "polish-oai-2025-stage2-source-extraction",
+    "testInputPath": "/benchmarks/polish-oai-2025-stage2-source-extraction/test_input.jsonl",
+    "sampleSubmissionPath": "/benchmarks/polish-oai-2025-stage2-source-extraction/sample_submission.jsonl",
+    "testFilename": "test_input.jsonl",
+    "sampleFilename": "sample_submission.jsonl",
+    "samplePreview": "{\"claim_id\": \"claim_00\", \"doc_ids\": [\"doc_001\", \"doc_000\", \"doc_002\", \"doc_003\", \"doc_004\"], \"verdict\": \"SUPPORT\"}\n{\"claim_id\": \"claim_01\", \"doc_ids\": [\"doc_004\", \"doc_003\", \"doc_005\", \"doc_006\", \"doc_007\"], \"verdict\": \"CONTRADICT\"}\n{\"claim_id\": \"claim_02\", \"doc_ids\": [\"doc_007\", \"doc_006\", \"doc_008\", \"doc_009\", \"doc_010\"], \"verdict\": \"NEI\"}\n{\"claim_id\": \"claim_03\", \"doc_ids\": [\"doc_010\", \"doc_009\", \"doc_011\", \"doc_012\", \"doc_013\"], \"verdict\": \"SUPPORT\"}\n{\"claim_id\": \"claim_04\", \"doc_ids\": [\"doc_013\", \"doc_012\", \"doc_014\", \"doc_015\", \"doc_016\"], \"verdict\": \"CONTRADICT\"}\n{\"claim_id\": \"claim_05\", \"doc_ids\": [\"doc_016\", \"doc_015\", \"doc_017\", \"doc_018\", \"doc_019\"], \"verdict\": \"NEI\"}\n{\"claim_id\": \"claim_06\", \"doc_ids\": [\"doc_019\", \"doc_018\", \"doc_020\", \"doc_021\", \"doc_022\"], \"verdict\": \"SUPPORT\"}\n{\"claim_id\": \"claim_07\", \"doc_ids\": [\"doc_022\", \"doc_021\", \"doc_023\", \"doc_024\", \"doc_025\"], \"verdict\": \"CONTRADICT\"}\n... (12 dòng nữa)"
+  },
+  "ioai-2026-athome-task-3": {
+    "family": "animal_deduction",
+    "metricName": "Deduction Score (IOAI 2026)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score}_i = \\max\\big(0,\\; \\mathbb{1}[\\hat{a}_i = a_i] - 0.02 \\cdot q_i\\big), \\quad q_i \\le 15$$",
+    "submissionFormat": "jsonl",
+    "acceptedExtensions": [
+      ".jsonl",
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "row_id",
+      "predicted_animal",
+      "queries_used"
+    ],
+    "schemaDescription": "JSONL mỗi dòng: `{\"row_id\": \"row_00\", \"predicted_animal\": \"platypus\", \"queries_used\": 6}` (tối đa 15 câu hỏi).",
+    "sourceNote": "Áp dụng **đúng công thức phạt `0.02 × queries_used`** và ngân sách `15` câu hỏi của IOAI 2026 At-Home Task 3.",
+    "testCount": 20,
+    "baselineScore": 65.7,
+    "targetScore": 98.0,
+    "slug": "ioai-2026-athome-task-3",
+    "testInputPath": "/benchmarks/ioai-2026-athome-task-3/test_input.jsonl",
+    "sampleSubmissionPath": "/benchmarks/ioai-2026-athome-task-3/sample_submission.jsonl",
+    "testFilename": "test_input.jsonl",
+    "sampleFilename": "sample_submission.jsonl",
+    "samplePreview": "{\"row_id\": \"row_00\", \"predicted_animal\": \"platypus\", \"queries_used\": 4}\n{\"row_id\": \"row_01\", \"predicted_animal\": \"narwhal\", \"queries_used\": 5}\n{\"row_id\": \"row_02\", \"predicted_animal\": \"axolotl\", \"queries_used\": 6}\n{\"row_id\": \"row_03\", \"predicted_animal\": \"pangolin\", \"queries_used\": 7}\n{\"row_id\": \"row_04\", \"predicted_animal\": \"okapi\", \"queries_used\": 8}\n{\"row_id\": \"row_05\", \"predicted_animal\": \"cassowary\", \"queries_used\": 9}\n{\"row_id\": \"row_06\", \"predicted_animal\": \"manatee\", \"queries_used\": 4}\n{\"row_id\": \"row_07\", \"predicted_animal\": \"lemur\", \"queries_used\": 5}\n... (12 dòng nữa)"
+  },
+  "ioai-2026-athome-task-2": {
+    "family": "robot_delivery_sim",
+    "metricName": "Episode Success Rate (SR)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{SR} = \\frac{\\#\\text{ successful delivery episodes}}{\\#\\text{ total episodes}}$$",
+    "submissionFormat": "jsonl",
+    "acceptedExtensions": [
+      ".jsonl",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "layout_id",
+      "episode_seed",
+      "actions ([0..5])"
+    ],
+    "schemaDescription": "Upload `predictions.jsonl` (hoặc `predictions.zip` chứa `predictions.jsonl`), mỗi dòng: `{\"layout_id\": \"test_0000\", \"episode_seed\": 300000, \"actions\": [1,2,4,0,5]}` với `0=south, 1=north, 2=east, 3=west, 4=pickup, 5=dropoff`.",
+    "sourceNote": "20 bản đồ `8×8` có **tường, 6 depot A–F, đã kiểm chứng BFS có đường đi hợp lệ** — Judge mô phỏng trực tiếp từng bước đi đúng đề IOAI 2026 At-Home Task 2.",
+    "testCount": 20,
+    "baselineScore": 60.0,
+    "targetScore": 100.0,
+    "slug": "ioai-2026-athome-task-2",
+    "testInputPath": "/benchmarks/ioai-2026-athome-task-2/test_input.jsonl",
+    "sampleSubmissionPath": "/benchmarks/ioai-2026-athome-task-2/sample_submission.jsonl",
+    "testFilename": "test_input.jsonl",
+    "sampleFilename": "sample_submission.jsonl",
+    "samplePreview": "{\"layout_id\": \"test_0000\", \"episode_seed\": 300000, \"actions\": [0, 0, 3, 3, 3, 3, 1, 1, 2, 1, 1, 1, 2, 2, 2, 2, 1, 1, 4, 0, 0, 3, 3, 1, 3, 1, 3, 3, 3, 3, 5]}\n{\"layout_id\": \"test_0001\", \"episode_seed\": 300001, \"actions\": [0, 0, 0, 3, 4, 1, 1, 1, 2, 2, 2, 2, 5]}\n{\"layout_id\": \"test_0002\", \"episode_seed\": 300002, \"actions\": [0, 0, 0, 0, 0, 0, 0, 4, 1, 1, 1, 2, 2, 2, 2, 5]}\n{\"layout_id\": \"test_0003\", \"episode_seed\": 300003, \"actions\": [2, 2, 2, 1, 4, 0, 0, 2, 0, 0, 2, 2, 2, 5]}\n{\"layout_id\": \"test_0004\", \"episode_seed\": 300004, \"actions\": [0, 4, 1, 3, 1, 1, 3, 3, 5]}\n{\"layout_id\": \"test_0005\", \"episode_seed\": 300005, \"actions\": [0, 0, 4, 1, 1, 2, 2, 2, 1, 2, 5]}\n{\"layout_id\": \"test_0006\", \"episode_seed\": 300006, \"actions\": [1, 3, 3, 3, 3, 3, 3, 4, 2, 2, 2, 2, 2, 2, 2, 5]}\n{\"layout_id\": \"test_0007\", \"episode_seed\": 300007, \"actions\": [2, 0, 0, 0, 3, 4, 2, 1, 2, 2, 2, 2, 0, 2, 2, 5]}\n... (12 dòng nữa)"
+  },
+  "iaio-2025-practical-coding-rainbow-dqn": {
+    "family": "dqn_returns",
+    "metricName": "Mean Return (Target ≥ 200)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\text{clip}\\!\\left(\\frac{\\overline{R}}{200} \\times 100,\\; 0,\\; 100\\right)$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "episode_id",
+      "return_score"
+    ],
+    "schemaDescription": "CSV gồm 2 cột `episode_id,return_score` ghi lại tổng phần thưởng đánh giá trên 30 episodes (`ep_00`..`ep_29`).",
+    "sourceNote": "Bám sát ngưỡng mục tiêu **điểm trung bình ≥ 200** của đề IAIO 2025 Double DQN + PER.",
+    "testCount": 30,
+    "baselineScore": 85.37,
+    "targetScore": 100.0,
+    "slug": "iaio-2025-practical-coding-rainbow-dqn",
+    "testInputPath": "/benchmarks/iaio-2025-practical-coding-rainbow-dqn/test_input.csv",
+    "sampleSubmissionPath": "/benchmarks/iaio-2025-practical-coding-rainbow-dqn/sample_submission.csv",
+    "testFilename": "test_input.csv",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "episode_id,return_score\nep_00,123.38\nep_01,160.97\nep_02,173.56\nep_03,208.76\nep_04,153.6\nep_05,205.69\nep_06,138.45\n... (23 dòng nữa)"
+  },
+  "ioai-2024-scientific-cv-madarian-cow": {
+    "family": "concept_steering",
+    "metricName": "Concept Steering Score",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{R_{\\text{cow+hydrant}} + R_{\\text{other\\_clean}} + R_{\\text{preserved}}}{3}$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].id",
+      "prompt_class",
+      "has_hydrant",
+      "class_preserved"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"id\": \"prompt_00\", \"prompt_class\": \"cow\", \"has_hydrant\": 1, \"class_preserved\": 1}]}` cho 6 lớp gốc (`cow, cat, horse, pizza, bus, tv`).",
+    "sourceNote": "Đúng **6 lớp kiểm thử chính thức** (`cow, cat, horse, pizza, bus, tv`) và tiêu chí chèn trụ cứu hỏa của IOAI 2024 Madarian Cow.",
+    "testCount": 24,
+    "baselineScore": 88.61,
+    "targetScore": 100.0,
+    "slug": "ioai-2024-scientific-cv-madarian-cow",
+    "testInputPath": "/benchmarks/ioai-2024-scientific-cv-madarian-cow/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2024-scientific-cv-madarian-cow/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\n  \"predictions\": [\n    {\n      \"id\": \"prompt_00\",\n      \"prompt_class\": \"cow\",\n      \"has_hydrant\": 1,\n      \"class_preserved\": 1\n    },\n... (140 dòng nữa)"
+  },
+  "ioai-2024-practical-generative-multimedia": {
+    "family": "multimedia_rubric",
+    "metricName": "Composite Rubric (CLIP + Consistency + Adherence)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{1}{3}\\left(\\min\\!\\left(1,\\frac{\\text{CLIP}}{0.35}\\right) + \\text{Temporal} + \\text{Adherence}\\right)$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "album_cover_prompt",
+      "segments[].{id,clip_score,temporal_consistency,prompt_adherence}"
+    ],
+    "schemaDescription": "JSON báo cáo điểm đánh giá đa phương tiện cho bìa album và 6 phân đoạn video theo 3 tiêu chí chính thức của IOAI 2024 Practical Round.",
+    "sourceNote": "Vì đề thực tế chấm sáng tạo video/ảnh bởi giám khảo, Judge chuẩn hóa chấm **đúng 3 tiêu chí rubric** của đề IOAI 2024 Practical.",
+    "testCount": 6,
+    "baselineScore": 83.52,
+    "targetScore": 100.0,
+    "slug": "ioai-2024-practical-generative-multimedia",
+    "testInputPath": "/benchmarks/ioai-2024-practical-generative-multimedia/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/ioai-2024-practical-generative-multimedia/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\n  \"album_cover_prompt\": \"Surreal neon synthwave skyline reflecting moonlight on calm ocean water\",\n  \"segments\": [\n    {\n      \"id\": \"seg_00\",\n      \"clip_score\": 0.29,\n      \"temporal_consistency\": 0.82,\n      \"prompt_adherence\": 0.78\n... (33 dòng nữa)"
+  },
+  "polish-oai-2025-stage2-borrowing-credit-scoring": {
+    "family": "counterfactual_credit",
+    "metricName": "Counterfactual (Validity + Plausibility + Proximity)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Score} = \\frac{\\text{Validity} + \\mathbb{E}[e^{-0.35\\|x'- \\mu_+\\|^2}] + \\mathbb{E}[e^{-0.5\\|x'-x\\|_2}]}{3}$$",
+    "submissionFormat": "csv",
+    "acceptedExtensions": [
+      ".csv",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "id",
+      "x1",
+      "x2"
+    ],
+    "schemaDescription": "CSV gồm 3 cột `id,x1,x2` đề xuất điểm tài chính mới `(x1, x2)` để chuyển quyết định từ **từ chối → duyệt vay** gần nhất và thực tế nhất.",
+    "sourceNote": "Đúng 3 tiêu chí Polish OAI 2025 Stage 2 (Hiệu quả đổi quyết định, Tính thực tế mật độ dữ liệu, Khoảng cách L2 nhỏ nhất).",
+    "testCount": 25,
+    "baselineScore": 59.45,
+    "targetScore": 100.0,
+    "slug": "polish-oai-2025-stage2-borrowing-credit-scoring",
+    "testInputPath": "/benchmarks/polish-oai-2025-stage2-borrowing-credit-scoring/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/polish-oai-2025-stage2-borrowing-credit-scoring/sample_submission.csv",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.csv",
+    "samplePreview": "id,x1,x2\napp_00,-0.0546,0.2179\napp_01,0.7496,-0.3216\napp_02,0.2821,0.1461\napp_03,0.8641,-0.1126\napp_04,-0.4817,0.7923\napp_05,0.0797,0.3113\napp_06,0.2555,0.3794\n... (18 dòng nữa)"
+  },
+  "polish-oai-2025-stage2-non-normal-distribution": {
+    "family": "denoise_multitask",
+    "metricName": "Multi-task (Scaled Acc + Denoise + Param)",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{AccScore} = \\text{clip}\\!\\left(\\frac{\\text{acc}-0.5}{0.45}, 0, 1\\right), \\quad \\text{Score} = \\frac{\\text{AccScore} + S_{\\text{denoise}} + S_{\\text{param}}}{3}$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "predictions[].id",
+      "noise_type",
+      "param",
+      "denoised"
+    ],
+    "schemaDescription": "JSON `{\"predictions\": [{\"id\": \"nd_00\", \"noise_type\": \"gaussian\"|\"uniform\", \"param\": 0.15, \"denoised\": [16 floats]}]}`.",
+    "sourceNote": "Áp dụng **đúng công thức scaled accuracy** của Polish OAI 2025 Stage 2 Non-Normal Distribution.",
+    "testCount": 20,
+    "baselineScore": 86.09,
+    "targetScore": 100.0,
+    "slug": "polish-oai-2025-stage2-non-normal-distribution",
+    "testInputPath": "/benchmarks/polish-oai-2025-stage2-non-normal-distribution/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/polish-oai-2025-stage2-non-normal-distribution/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\"predictions\": [{\"id\": \"nd_00\", \"noise_type\": \"gaussian\", \"param\": 0.3175, \"denoised\": [0.1237, 0.2819, 0.882, 0.914, 0.389, 0.5015, 0.4682, 0.1641, 0.2771, 0.2246, 0.4859, 0.7559, 0.7138, 0.5184, 0.6341, 0.5899]}, {\"id\": \"nd_01\", \"noise_type\": \"uniform\", \"param\": 0.1478, \"denoised\": [0.4018, 0.2286, 0.2398, 0.4753, 0.8406, 0.5733, 0.366, 0.5564, 0.6961, 0.755, 0.9289, 0.2691, 0.2046, 0.3317, 0.3033, 0.3249]}, {\"id\": \"nd_02\", \"noise_type\": \"gaussian\", \"param\": 0.1979, \"denoised\": [0.1845, 0.151, 0.7135, 0.7141, 0.1936, 0.7906, 0.7485, 0.7908, 0.8115, 0.2852, 0.1642, 0.6596, 0.329, 0.6804, 0.8739, 0.8251]}, {\"id\": \"nd_03\", \"noise_type\": \"uniform\", \"param\": 0.1839, \"denoised\": [0.4605, 0.6594, 0.7809, 0.1399, 0.8477, 0.5344, 0.2515, 0.5367, 0.4201, 0.7278, 0.7627, 0.5152, 0.1363, 0.543, 0.1734, 0.8933]}, {\"id\": \"nd_04\", \"noise_type\": \"gaussian\", \"param\": 0.2827, \"denoised\": [0.1421, 0.197, 0.5823, 0.8642, 0.1381, 0.289, 0.8032, 0.6266, 0.8592, 0.8312, 0.5238, 0.6037, 0.8963, 0.7387, 0.8391, 0.4947]}, {\"id\": \"nd_05\", \"noise_type\": \"uniform\", \"param\": 0.1523, \"denoised\": [0.6727, 0.862, 0.1738, 0.2574, 0.2589, 0.7454, 0.8406, 0.5888, 0.4418, 0.6616, 0.3022, 0.4802, 0.1904, 0.9162, 0.5363, 0.6741]}, {\"id\": \"nd_06\", \"noise_type\": \"gaussian\", \"param\": 0.2543, \"denoised\": [0.6504, 0.4301, 0.2999, 0.806, 0.8665, 0.1465, 0.8597, 0.252, 0.3988, 0.1607, 0.2567, 0.6669, 0.2367, 0.5665, 0.739, 0.1276]}, {\"id\": \"nd_07\", \"noise_type\": \"uniform\", \"param\": 0.2467, \"denoised\": [0.7397, 0.1901, 0.7765, 0.8006, 0.8004, 0.7388, 0.3854, 0.5767, 0.2847, 0.3118, 0.4604, 0.8799, 0.7881, 0.6618, 0.7192, 0.5604]}, {\"id\": \"nd_08\", \"noise_type\": \"gaussian\", \"param\": 0.3805, \"denoised\": [0.168, 0.1065, 0.1456, 0.5375, 0.1618, 0.3948, 0.6566, 0.5459, 0.7613, 0.7942, 0.8662, 0.3414, 0.3788, 0.651, 0.6032, 0.272]}, {\"id\": \"nd_09\", \"noise_type\": \"uniform\", \"param\": 0.3095, \"denoised\": [0.6305, 0.1558, 0.795, 0.3796, 0.1235, 0.6142, 0.4616, 0.6999, 0.5838, 0.1927, 0.4008, 0.2594, 0.9236, 0.6193, 0.5895, 0.4315]}, {\"id\": \"nd_10\", \"noise_type\": \"gaussian\", \"param\": 0.2011, \"denoised\": [0.2415, 0.1591, 0.836, 0.7793, 0.4968, 0.5848, 0.6482, 0.6283, 0.2898, 0.337, 0.8252, 0.1416, 0.6231, 0.5267, 0.9004, 0.1688]}, {\"id\": \"nd_11\", \"noise_type\": \"uniform\", \"param\": 0.3223, \"denoised\": [0.5822, 0.3104, 0.8033, 0.3617, 0.5029, 0.3688, 0.2055, 0.6039, 0.3904, 0.5412, 0.3152, 0.6053, 0.6322, 0.4192, 0.8409, 0.3797]}, {\"id\": \"nd_12\", \"noise_type\": \"gaussian\", \"param\": 0.209, \"denoised\": [0.3144, 0.4866, 0.3138, 0.6635, 0.7583, 0.7951, 0.3982, 0.5, 0.4117, 0.6813, 0.83, 0.3276, 0.815, 0.7125, 0.3788, 0.3134]}, {\"id\": \"nd_13\", \"noise_type\": \"uniform\", \"param\": 0.2039, \"denoised\": [0.7555, 0.6424, 0.2132, 0.4501, 0.2364, 0.7963, 0.3492, 0.3736, 0.7846, 0.4475, 0.868, 0.7905, 0.8365, 0.5644, 0.2373, 0.5333]}, {\"id\": \"nd_14\", \"noise_type\": \"gaussian\", \"param\": 0.2306, \"denoised\": [0.7801, 0.7035, 0.2873, 0.5698, 0.7729, 0.7558, 0.1681, 0.3528, 0.9176, 0.7021, 0.5123, 0.5597, 0.6391, 0.7131, 0.7949, 0.6058]}, {\"id\": \"nd_15\", \"noise_type\": \"uniform\", \"param\": 0.1585, \"denoised\": [0.4151, 0.3911, 0.6094, 0.6874, 0.7484, 0.1449, 0.4608, 0.8053, 0.3143, 0.2614, 0.2121, 0.6571, 0.3101, 0.5173, 0.2807, 0.3205]}, {\"id\": \"nd_16\", \"noise_type\": \"gaussian\", \"param\": 0.0564, \"denoised\": [0.8388, 0.3048, 0.7329, 0.7289, 0.7151, 0.4292, 0.3084, 0.5518, 0.7125, 0.8211, 0.7745, 0.6553, 0.3937, 0.6829, 0.3607, 0.5896]}, {\"id\": \"nd_17\", \"noise_type\": \"gaussian\", \"param\": 0.3294, \"denoised\": [0.393, 0.7928, 0, 0.2905, 0.8083, 0.3247, 0.7813, 0.8498, 0.4654, 0.2239, 0.393, 0.1922, 0.4659, 0.1537, 0.8857, 0.5952]}, {\"id\": \"nd_18\", \"noise_type\": \"uniform\", \"param\": 0.1012, \"denoised\": [0.892, 0.9286, 0.3612, 0.644, 0.2891, 0.7699, 0.4575, 0.5687, 0.2461, 0.3114, 0.4169, 0.6258, 0.3061, 0.3964, 0.5345, 0.5266]}, {\"id\": \"nd_19\", \"noise_type\": \"gaussian\", \"param\": 0.2877, \"denoised\": [0.6599, 0.5054, 0.7627, 0.1679, 0.1172, 0.8324, 0.4143, 0.8637, 0.4212, 0.5644, 0.1833, 0.7909, 0.7177, 0.4217, 0.38, 0.1857]}]}"
+  },
+  "usnaao-2025-round2-prob2-nlp-tokenization": {
+    "family": "mla_verification",
+    "metricName": "MLA Factorization MSE & KV Cache Check",
+    "direction": "lower",
+    "formulaLatex": "$$\\text{MSE} = \\frac{1}{D^2}\\|W^{UM} W^{DKV} - \\tilde{W}^{M,\\text{GQA}}\\|_F^2, \\quad \\text{kv}_{\\text{MLA}} = r$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "W_DKV_MLA (r×D)",
+      "W_UM_MLA (D×r)",
+      "mla_kv_cache_dim"
+    ],
+    "schemaDescription": "JSON chứa `W_DKV_MLA` (`2×8`), `W_UM_MLA` (`8×2`) và `mla_kv_cache_dim` (số chiều KV-cache mỗi token trong MLA, theo Part 14 của đề US-NAAO).",
+    "sourceNote": "Đúng bài toán `GQA_2_MLA` (Part 10) và kích thước `kv-cache` (Part 14) của US-NAAO 2025 Round 2 Problem 2.",
+    "testCount": 1,
+    "baselineScore": 99.08,
+    "targetScore": 100.0,
+    "slug": "usnaao-2025-round2-prob2-nlp-tokenization",
+    "testInputPath": "/benchmarks/usnaao-2025-round2-prob2-nlp-tokenization/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/usnaao-2025-round2-prob2-nlp-tokenization/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\n  \"W_DKV_MLA\": [\n    [\n      -0.4275,\n      0.9121,\n      1.0215,\n      0.8911,\n      0.5952,\n... (51 dòng nữa)"
+  },
+  "usnaao-2025-round2-prob3-graph-rl": {
+    "family": "clip_retrieval",
+    "metricName": "CLIP Top-1 Retrieval Accuracy",
+    "direction": "higher",
+    "formulaLatex": "$$\\text{Top1} = \\frac{1}{B}\\sum_{i=0}^{B-1} \\mathbb{1}\\!\\left[\\arg\\max_j \\frac{I_i^\\top T_j}{\\|I_i\\|\\|T_j\\|} = i\\right]$$",
+    "submissionFormat": "json",
+    "acceptedExtensions": [
+      ".json",
+      ".zip"
+    ],
+    "requiredColumns": [
+      "image_embeddings (16×8)",
+      "text_embeddings (16×8)"
+    ],
+    "schemaDescription": "JSON chứa `image_embeddings` và `text_embeddings` (mỗi ma trận `16×8`) đã căn chỉnh cặp `(i, i)` cho bài toán CLIP Contrastive Learning.",
+    "sourceNote": "Đúng hàm mục tiêu đối xứng InfoNCE / cosine similarity của đề US-NAAO 2025 Round 2 Problem 3 (CLIP).",
+    "testCount": 16,
+    "baselineScore": 68.75,
+    "targetScore": 100.0,
+    "slug": "usnaao-2025-round2-prob3-graph-rl",
+    "testInputPath": "/benchmarks/usnaao-2025-round2-prob3-graph-rl/test_input.json",
+    "sampleSubmissionPath": "/benchmarks/usnaao-2025-round2-prob3-graph-rl/sample_submission.json",
+    "testFilename": "test_input.json",
+    "sampleFilename": "sample_submission.json",
+    "samplePreview": "{\n  \"image_embeddings\": [\n    [\n      0.18399,\n      -0.02376,\n      0.18609,\n      0.35842,\n      -0.51916,\n... (318 dòng nữa)"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "image_id": "coin_img_00",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 3
+    },
+    {
+      "image_id": "coin_img_01",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 3
+    },
+    {
+      "image_id": "coin_img_02",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 4
+    },
+    {
+      "image_id": "coin_img_03",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 4
+    },
+    {
+      "image_id": "coin_img_04",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 3
+    },
+    {
+      "image_id": "coin_img_05",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 3
+    },
+    {
+      "image_id": "coin_img_06",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 2
+    },
+    {
+      "image_id": "coin_img_07",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 2
+    },
+    {
+      "image_id": "coin_img_08",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 2
+    },
+    {
+      "image_id": "coin_img_09",
+      "width": 224,
+      "height": 224,
+      "coin_count_hint": 2
+    }
+  ]
+}

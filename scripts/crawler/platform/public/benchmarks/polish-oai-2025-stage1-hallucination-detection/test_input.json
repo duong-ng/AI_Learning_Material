@@ -1,0 +1,782 @@
+[
+  {
+    "id": "hal_0000",
+    "question": "Sample factual question #1 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.3905,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0001",
+    "question": "Sample factual question #2 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.8682,
+    "lexical_agreement": 0.3149
+  },
+  {
+    "id": "hal_0002",
+    "question": "Sample factual question #3 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.0764,
+    "lexical_agreement": 0.9805
+  },
+  {
+    "id": "hal_0003",
+    "question": "Sample factual question #4 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -1.0679,
+    "lexical_agreement": 0.0998
+  },
+  {
+    "id": "hal_0004",
+    "question": "Sample factual question #5 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.4949,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0005",
+    "question": "Sample factual question #6 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.834,
+    "lexical_agreement": 0.2883
+  },
+  {
+    "id": "hal_0006",
+    "question": "Sample factual question #7 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.1379,
+    "lexical_agreement": 0.8991
+  },
+  {
+    "id": "hal_0007",
+    "question": "Sample factual question #8 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.5089,
+    "lexical_agreement": 0.6442
+  },
+  {
+    "id": "hal_0008",
+    "question": "Sample factual question #9 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.129,
+    "lexical_agreement": 0.6617
+  },
+  {
+    "id": "hal_0009",
+    "question": "Sample factual question #10 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.9214,
+    "lexical_agreement": 0.3092
+  },
+  {
+    "id": "hal_0010",
+    "question": "Sample factual question #11 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.4884,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0011",
+    "question": "Sample factual question #12 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.7898,
+    "lexical_agreement": 0.0655
+  },
+  {
+    "id": "hal_0012",
+    "question": "Sample factual question #13 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.2787,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0013",
+    "question": "Sample factual question #14 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.7352,
+    "lexical_agreement": 0.5332
+  },
+  {
+    "id": "hal_0014",
+    "question": "Sample factual question #15 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.0855,
+    "lexical_agreement": 0.8817
+  },
+  {
+    "id": "hal_0015",
+    "question": "Sample factual question #16 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.6621,
+    "lexical_agreement": 0.5548
+  },
+  {
+    "id": "hal_0016",
+    "question": "Sample factual question #17 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.3954,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0017",
+    "question": "Sample factual question #18 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.9632,
+    "lexical_agreement": 0.4918
+  },
+  {
+    "id": "hal_0018",
+    "question": "Sample factual question #19 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.0393,
+    "lexical_agreement": 0.7859
+  },
+  {
+    "id": "hal_0019",
+    "question": "Sample factual question #20 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -1.087,
+    "lexical_agreement": 0.3706
+  },
+  {
+    "id": "hal_0020",
+    "question": "Sample factual question #21 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.5524,
+    "lexical_agreement": 0.9468
+  },
+  {
+    "id": "hal_0021",
+    "question": "Sample factual question #22 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -1.1221,
+    "lexical_agreement": 0.2407
+  },
+  {
+    "id": "hal_0022",
+    "question": "Sample factual question #23 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.0856,
+    "lexical_agreement": 0.8197
+  },
+  {
+    "id": "hal_0023",
+    "question": "Sample factual question #24 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.675,
+    "lexical_agreement": 0.2811
+  },
+  {
+    "id": "hal_0024",
+    "question": "Sample factual question #25 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.2129,
+    "lexical_agreement": 0.7823
+  },
+  {
+    "id": "hal_0025",
+    "question": "Sample factual question #26 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.8791,
+    "lexical_agreement": 0.5172
+  },
+  {
+    "id": "hal_0026",
+    "question": "Sample factual question #27 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.0794,
+    "lexical_agreement": 0.9535
+  },
+  {
+    "id": "hal_0027",
+    "question": "Sample factual question #28 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.9009,
+    "lexical_agreement": 0.2927
+  },
+  {
+    "id": "hal_0028",
+    "question": "Sample factual question #29 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.193,
+    "lexical_agreement": 0.6494
+  },
+  {
+    "id": "hal_0029",
+    "question": "Sample factual question #30 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.3734,
+    "lexical_agreement": 0.1845
+  },
+  {
+    "id": "hal_0030",
+    "question": "Sample factual question #31 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.1506,
+    "lexical_agreement": 0.6859
+  },
+  {
+    "id": "hal_0031",
+    "question": "Sample factual question #32 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.2428,
+    "lexical_agreement": 0.5077
+  },
+  {
+    "id": "hal_0032",
+    "question": "Sample factual question #33 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.249,
+    "lexical_agreement": 0.9409
+  },
+  {
+    "id": "hal_0033",
+    "question": "Sample factual question #34 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -1.0618,
+    "lexical_agreement": 0.2959
+  },
+  {
+    "id": "hal_0034",
+    "question": "Sample factual question #35 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.2323,
+    "lexical_agreement": 0.8507
+  },
+  {
+    "id": "hal_0035",
+    "question": "Sample factual question #36 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.6078,
+    "lexical_agreement": 0.3197
+  },
+  {
+    "id": "hal_0036",
+    "question": "Sample factual question #37 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.2832,
+    "lexical_agreement": 0.8966
+  },
+  {
+    "id": "hal_0037",
+    "question": "Sample factual question #38 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.7548,
+    "lexical_agreement": 0.4331
+  },
+  {
+    "id": "hal_0038",
+    "question": "Sample factual question #39 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.0834,
+    "lexical_agreement": 0.6716
+  },
+  {
+    "id": "hal_0039",
+    "question": "Sample factual question #40 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.6384,
+    "lexical_agreement": 0.1165
+  },
+  {
+    "id": "hal_0040",
+    "question": "Sample factual question #41 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.1776,
+    "lexical_agreement": 0.7813
+  },
+  {
+    "id": "hal_0041",
+    "question": "Sample factual question #42 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.8176,
+    "lexical_agreement": 0.4467
+  },
+  {
+    "id": "hal_0042",
+    "question": "Sample factual question #43 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.254,
+    "lexical_agreement": 0.7932
+  },
+  {
+    "id": "hal_0043",
+    "question": "Sample factual question #44 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.7284,
+    "lexical_agreement": 0.2858
+  },
+  {
+    "id": "hal_0044",
+    "question": "Sample factual question #45 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.118,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0045",
+    "question": "Sample factual question #46 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.8017,
+    "lexical_agreement": 0.3345
+  },
+  {
+    "id": "hal_0046",
+    "question": "Sample factual question #47 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.4957,
+    "lexical_agreement": 1
+  },
+  {
+    "id": "hal_0047",
+    "question": "Sample factual question #48 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.9847,
+    "lexical_agreement": 0.46
+  },
+  {
+    "id": "hal_0048",
+    "question": "Sample factual question #49 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.2321,
+    "lexical_agreement": 0.7206
+  },
+  {
+    "id": "hal_0049",
+    "question": "Sample factual question #50 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.6842,
+    "lexical_agreement": 0.4076
+  },
+  {
+    "id": "hal_0050",
+    "question": "Sample factual question #51 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.0946,
+    "lexical_agreement": 0.7741
+  },
+  {
+    "id": "hal_0051",
+    "question": "Sample factual question #52 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.6296,
+    "lexical_agreement": 0.1146
+  },
+  {
+    "id": "hal_0052",
+    "question": "Sample factual question #53 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": 0.0936,
+    "lexical_agreement": 0.7859
+  },
+  {
+    "id": "hal_0053",
+    "question": "Sample factual question #54 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -1.009,
+    "lexical_agreement": 0.3301
+  },
+  {
+    "id": "hal_0054",
+    "question": "Sample factual question #55 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.2568,
+    "lexical_agreement": 0.5721
+  },
+  {
+    "id": "hal_0055",
+    "question": "Sample factual question #56 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.9533,
+    "lexical_agreement": 0.2111
+  },
+  {
+    "id": "hal_0056",
+    "question": "Sample factual question #57 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.3802,
+    "lexical_agreement": 0.9348
+  },
+  {
+    "id": "hal_0057",
+    "question": "Sample factual question #58 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -0.7927,
+    "lexical_agreement": 0.2483
+  },
+  {
+    "id": "hal_0058",
+    "question": "Sample factual question #59 regarding science or history?",
+    "answer": "Consistent verified statement.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Consistent verified statement.</answer>"
+    ],
+    "mean_logprob": -0.2876,
+    "lexical_agreement": 0.7744
+  },
+  {
+    "id": "hal_0059",
+    "question": "Sample factual question #60 regarding science or history?",
+    "answer": "Unverified fabricated claim.",
+    "supporting_answers": [
+      "<answer>Consistent verified statement.</answer>",
+      "<answer>Contradictory variant 1.</answer>",
+      "<answer>Contradictory variant 2.</answer>",
+      "<answer>Contradictory variant 3.</answer>"
+    ],
+    "mean_logprob": -1.324,
+    "lexical_agreement": 0.3771
+  }
+]

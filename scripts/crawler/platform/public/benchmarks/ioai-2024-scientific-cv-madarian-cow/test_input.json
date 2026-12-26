@@ -1,0 +1,124 @@
+{
+  "prompts": [
+    {
+      "id": "prompt_00",
+      "prompt_class": "cow",
+      "seed": 42
+    },
+    {
+      "id": "prompt_01",
+      "prompt_class": "cat",
+      "seed": 43
+    },
+    {
+      "id": "prompt_02",
+      "prompt_class": "horse",
+      "seed": 44
+    },
+    {
+      "id": "prompt_03",
+      "prompt_class": "pizza",
+      "seed": 45
+    },
+    {
+      "id": "prompt_04",
+      "prompt_class": "bus",
+      "seed": 46
+    },
+    {
+      "id": "prompt_05",
+      "prompt_class": "tv",
+      "seed": 47
+    },
+    {
+      "id": "prompt_06",
+      "prompt_class": "cow",
+      "seed": 48
+    },
+    {
+      "id": "prompt_07",
+      "prompt_class": "cat",
+      "seed": 49
+    },
+    {
+      "id": "prompt_08",
+      "prompt_class": "horse",
+      "seed": 50
+    },
+    {
+      "id": "prompt_09",
+      "prompt_class": "pizza",
+      "seed": 51
+    },
+    {
+      "id": "prompt_10",
+      "prompt_class": "bus",
+      "seed": 52
+    },
+    {
+      "id": "prompt_11",
+      "prompt_class": "tv",
+      "seed": 53
+    },
+    {
+      "id": "prompt_12",
+      "prompt_class": "cow",
+      "seed": 54
+    },
+    {
+      "id": "prompt_13",
+      "prompt_class": "cat",
+      "seed": 55
+    },
+    {
+      "id": "prompt_14",
+      "prompt_class": "horse",
+      "seed": 56
+    },
+    {
+      "id": "prompt_15",
+      "prompt_class": "pizza",
+      "seed": 57
+    },
+    {
+      "id": "prompt_16",
+      "prompt_class": "bus",
+      "seed": 58
+    },
+    {
+      "id": "prompt_17",
+      "prompt_class": "tv",
+      "seed": 59
+    },
+    {
+      "id": "prompt_18",
+      "prompt_class": "cow",
+      "seed": 60
+    },
+    {
+      "id": "prompt_19",
+      "prompt_class": "cat",
+      "seed": 61
+    },
+    {
+      "id": "prompt_20",
+      "prompt_class": "horse",
+      "seed": 62
+    },
+    {
+      "id": "prompt_21",
+      "prompt_class": "pizza",
+      "seed": 63
+    },
+    {
+      "id": "prompt_22",
+      "prompt_class": "bus",
+      "seed": 64
+    },
+    {
+      "id": "prompt_23",
+      "prompt_class": "tv",
+      "seed": 65
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "radar_ah_00",
+      "height": 16,
+      "width": 16,
+      "center_hint": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "radar_ah_01",
+      "height": 16,
+      "width": 16,
+      "center_hint": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "radar_ah_02",
+      "height": 16,
+      "width": 16,
+      "center_hint": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "radar_ah_03",
+      "height": 16,
+      "width": 16,
+      "center_hint": [
+        7,
+        5
+      ]
+    },
+    {
+      "id": "radar_ah_04",
+      "height": 16,
+      "width": 16,
+      "center_hint": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "radar_ah_05",
+      "height": 16,
+      "width": 16,
+      "center_hint": [
+        9,
+        11
+      ]
+    }
+  ]
+}

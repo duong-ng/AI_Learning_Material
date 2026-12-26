@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "goes_00",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 48.0
+    },
+    {
+      "id": "goes_01",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 64.1
+    },
+    {
+      "id": "goes_02",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 54.1
+    },
+    {
+      "id": "goes_03",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 64.3
+    },
+    {
+      "id": "goes_04",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 25.9
+    },
+    {
+      "id": "goes_05",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 62.5
+    },
+    {
+      "id": "goes_06",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 53.6
+    },
+    {
+      "id": "goes_07",
+      "height": 12,
+      "width": 12,
+      "sun_elevation_deg": 42.6
+    }
+  ]
+}

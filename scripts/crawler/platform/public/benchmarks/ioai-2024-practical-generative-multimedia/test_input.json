@@ -1,0 +1,28 @@
+{
+  "segments": [
+    {
+      "id": "seg_00",
+      "prompt": "Music video scene 1 aligned with remix beat drop."
+    },
+    {
+      "id": "seg_01",
+      "prompt": "Music video scene 2 aligned with remix beat drop."
+    },
+    {
+      "id": "seg_02",
+      "prompt": "Music video scene 3 aligned with remix beat drop."
+    },
+    {
+      "id": "seg_03",
+      "prompt": "Music video scene 4 aligned with remix beat drop."
+    },
+    {
+      "id": "seg_04",
+      "prompt": "Music video scene 5 aligned with remix beat drop."
+    },
+    {
+      "id": "seg_05",
+      "prompt": "Music video scene 6 aligned with remix beat drop."
+    }
+  ]
+}

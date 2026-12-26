@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "sat_00",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_01",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_02",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_03",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_04",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_05",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_06",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    },
+    {
+      "id": "sat_07",
+      "height": 12,
+      "width": 12,
+      "num_classes": 5
+    }
+  ]
+}

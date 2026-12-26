@@ -1,0 +1,304 @@
+{
+  "images": [
+    {
+      "image_id": "wild_00",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_01",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_02",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_03",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_04",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_05",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_06",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_07",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_08",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_09",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_10",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_11",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_12",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_13",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_14",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_15",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_16",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_17",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_18",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    },
+    {
+      "image_id": "wild_19",
+      "width": 224,
+      "height": 224,
+      "candidate_classes": [
+        "cat",
+        "dog",
+        "fox",
+        "deer",
+        "bear",
+        "eagle",
+        "wolf",
+        "owl"
+      ]
+    }
+  ]
+}

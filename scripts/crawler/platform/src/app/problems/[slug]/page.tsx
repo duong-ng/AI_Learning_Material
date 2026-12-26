@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getAllProblemSlugs, getProblemBySlug } from "@/lib/data";
+import { getJudgeSpecBySlug } from "@/lib/judge-specs";
 import { ProblemView } from "./problem-view";
 import type { Metadata } from "next";
 
@@ -37,9 +38,11 @@ export default async function ProblemDetailPage(props: Props) {
     notFound();
   }
 
+  const judgeSpec = getJudgeSpecBySlug(problem.slug);
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-      <ProblemView problem={problem} />
+      <ProblemView problem={problem} judgeSpec={judgeSpec} />
     </div>
   );
 }

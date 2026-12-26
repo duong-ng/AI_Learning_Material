@@ -16,11 +16,14 @@ import {
   Download,
   AlertTriangle,
   Lightbulb,
+  FlaskConical,
 } from "lucide-react";
 import { MarkdownMath } from "@/components/markdown-math";
 import { CodeViewer } from "@/components/code-viewer";
 import { MockTimer } from "@/components/mock-timer";
+import { ProblemJudge } from "@/components/problem-judge";
 import { formatDifficulty, formatDomain, formatCompetition, getNotebookLinks } from "@/lib/utils";
+import type { JudgeSpec } from "@/lib/judge-types";
 
 interface ProblemViewProps {
   problem: {
@@ -40,10 +43,11 @@ interface ProblemViewProps {
     datasetUrl?: string | null;
     officialPdfUrl?: string | null;
   };
+  judgeSpec?: JudgeSpec | null;
 }
 
-export function ProblemView({ problem }: ProblemViewProps) {
-  const [activeTab, setActiveTab] = useState<"description" | "editorial" | "starter" | "practice">("description");
+export function ProblemView({ problem, judgeSpec = null }: ProblemViewProps) {
+  const [activeTab, setActiveTab] = useState<"description" | "editorial" | "starter" | "judge" | "practice">("description");
   const [checklist, setChecklist] = useState({
     format: false,
     noNan: false,
@@ -179,6 +183,17 @@ export function ProblemView({ problem }: ProblemViewProps) {
               <ExternalLink className="w-3 h-3" />
             </a>
           )}
+
+          {judgeSpec && (
+            <button
+              type="button"
+              onClick={() => setActiveTab("judge")}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 px-3.5 py-2 text-xs font-bold text-emerald-300 transition-colors"
+            >
+              <FlaskConical className="w-3.5 h-3.5" />
+              <span>Chấm Bài (Judge)</span>
+            </button>
+          )}
         </div>
       </div>
 
@@ -227,6 +242,23 @@ export function ProblemView({ problem }: ProblemViewProps) {
           </button>
 
           <button
+            onClick={() => setActiveTab("judge")}
+            className={`flex items-center gap-2 px-4 py-3 text-sm font-bold border-b-2 transition-colors whitespace-nowrap ${
+              activeTab === "judge"
+                ? "border-emerald-500 text-emerald-400 bg-emerald-500/5"
+                : "border-transparent text-muted-foreground hover:text-slate-200"
+            }`}
+          >
+            <FlaskConical className="w-4 h-4 text-emerald-400" />
+            <span>4. Test &amp; Chấm Bài (Judge)</span>
+            {judgeSpec && (
+              <span className="rounded-full bg-emerald-500/20 px-1.5 py-0.2 text-[10px] font-bold text-emerald-300">
+                Judge
+              </span>
+            )}
+          </button>
+
+          <button
             onClick={() => setActiveTab("practice")}
             className={`flex items-center gap-2 px-4 py-3 text-sm font-bold border-b-2 transition-colors whitespace-nowrap ${
               activeTab === "practice"
@@ -235,7 +267,7 @@ export function ProblemView({ problem }: ProblemViewProps) {
             }`}
           >
             <Clock className="w-4 h-4 text-amber-400" />
-            <span>4. Ghi Chú & Thi Thử (5h)</span>
+            <span>5. Ghi Chú &amp; Thi Thử (5h)</span>
           </button>
         </nav>
       </div>
@@ -424,7 +456,12 @@ print("DataLoader sẵn sàng huấn luyện!")`}
         </div>
       )}
 
-      {/* Tab 4: Practice & Mock Timer */}
+      {/* Tab 4: Online Judge */}
+      {activeTab === "judge" && (
+        <ProblemJudge slug={problem.slug} spec={judgeSpec} />
+      )}
+
+      {/* Tab 5: Practice & Mock Timer */}
       {activeTab === "practice" && (
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {/* Timer & Checklist (Left col) */}

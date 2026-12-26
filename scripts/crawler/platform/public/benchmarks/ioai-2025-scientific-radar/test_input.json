@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "radar_os_00",
+      "height": 16,
+      "width": 16,
+      "classes": {
+        "0": "bg",
+        "1": "wall",
+        "2": "human"
+      }
+    },
+    {
+      "id": "radar_os_01",
+      "height": 16,
+      "width": 16,
+      "classes": {
+        "0": "bg",
+        "1": "wall",
+        "2": "human"
+      }
+    },
+    {
+      "id": "radar_os_02",
+      "height": 16,
+      "width": 16,
+      "classes": {
+        "0": "bg",
+        "1": "wall",
+        "2": "human"
+      }
+    },
+    {
+      "id": "radar_os_03",
+      "height": 16,
+      "width": 16,
+      "classes": {
+        "0": "bg",
+        "1": "wall",
+        "2": "human"
+      }
+    },
+    {
+      "id": "radar_os_04",
+      "height": 16,
+      "width": 16,
+      "classes": {
+        "0": "bg",
+        "1": "wall",
+        "2": "human"
+      }
+    },
+    {
+      "id": "radar_os_05",
+      "height": 16,
+      "width": 16,
+      "classes": {
+        "0": "bg",
+        "1": "wall",
+        "2": "human"
+      }
+    }
+  ]
+}
