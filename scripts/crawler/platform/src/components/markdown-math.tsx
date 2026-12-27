@@ -268,7 +268,7 @@ export function MarkdownMath({ content, className = "" }: MarkdownMathProps) {
           code({ className, children, ...props }) {
             const match = /language-(\w+)/.exec(className || "");
             const isInline = !match && !String(children).includes("\n");
-            
+
             if (isInline) {
               return (
                 <code
@@ -361,7 +361,7 @@ export function MarkdownMath({ content, className = "" }: MarkdownMathProps) {
                   <img
                     src={src}
                     alt={alt || "Minh họa kiến thức AI"}
-                    className="max-h-[500px] w-auto max-w-full rounded-xl object-contain mx-auto shadow-md"
+                    className="max-h-[500px] w-auto max-w-full rounded-xl object-contain mx-auto shadow-md bg-white/95 p-2"
                     loading="lazy"
                     onError={(e) => {
                       const target = e.currentTarget;
